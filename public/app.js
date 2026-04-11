@@ -119,21 +119,6 @@ if (demoForm) {
     renderSteps();
   });
 
-  demoForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!validateStep(current)) return;
-
-    const formData = new FormData(demoForm);
-    const name = formData.get("ownerName")?.toString().trim() || "there";
-    const salon = formData.get("salonName")?.toString().trim() || "your salon";
-    sessionStorage.setItem("aigroom-demo-name", name);
-    sessionStorage.setItem("aigroom-demo-salon", salon);
-    if (statusNode) {
-      statusNode.textContent = "Demo request captured. Redirecting to your confirmation page...";
-    }
-    window.location.href = "/thank-you/";
-  });
-
   renderSteps();
 }
 
@@ -144,4 +129,68 @@ if (successName) {
 }
 if (successSalon) {
   successSalon.textContent = sessionStorage.getItem("aigroom-demo-salon") || "your salon";
+}
+
+const leadForms = document.querySelectorAll("[data-lead-form]");
+for (const form of leadForms) {
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const submitButton = form.querySelector("[type='submit']");
+    const status = form.querySelector("[data-form-status]");
+    const originalLabel = submitButton?.textContent || "";
+
+    if (!form.reportValidity()) return;
+
+    const payload = Object.fromEntries(new FormData(form).entries());
+    payload.page_url = window.location.href;
+    payload.page_title = document.title;
+    payload.submitted_at = new Date().toISOString();
+
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+    }
+    if (status) {
+      status.textContent = "Sending your request...";
+    }
+
+    try {
+      const response = await fetch("https://n8n.clawhlp.com/webhook/aigroom-lead-inbound-v1", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
+
+      if (!response.ok) {
+        throw new Error(`Request failed with status ${response.status}`);
+      }
+
+      if (status) {
+        status.textContent = "Request sent. We will follow up shortly.";
+      }
+
+      sessionStorage.setItem("aigroom-demo-name", payload.name || payload.owner_name || "friend");
+      sessionStorage.setItem("aigroom-demo-salon", payload.salon_name || payload.company || "your salon");
+
+      const successHref = form.getAttribute("data-success-href");
+      if (successHref) {
+        window.location.href = successHref;
+        return;
+      }
+
+      form.reset();
+    } catch (error) {
+      if (status) {
+        status.textContent = "Sending failed. Please email ctmakc@gmail.com directly for now.";
+      }
+      console.error(error);
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = originalLabel;
+      }
+    }
+  });
 }

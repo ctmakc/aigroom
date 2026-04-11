@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | Software Demo</title>
+  <title>AIgroom | AI Transformation Demo</title>
   <meta name="description" content="Reserve a private AIgroom demo for your grooming salon and see your booking automation loop in action.">
   <link rel="canonical" href="https://aigroom.pages.dev/demo/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -15,14 +15,14 @@
 <body data-page="demo">
   <header class="site-header">
     <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
+      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Transformation for Grooming Salons</span></span></a>
       <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="nav-links" data-nav-links>
         <a href="/" data-page-link="home">Home</a>
         <a href="/services/" data-page-link="services">Services</a>
         <a href="/features/" data-page-link="features">Features & ROI</a>
         <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
+        <a href="/demo/" data-page-link="demo">Transformation Demo</a>
         <a href="/team/" data-page-link="team">Team</a>
         <a href="/contact/" data-page-link="contact">Contact</a>
       </nav>
@@ -33,7 +33,7 @@
     <section class="page-hero">
       <div class="shell">
         <div class="section-panel" data-reveal>
-          <span class="eyebrow">AI-Groom | Software Demo</span>
+          <span class="eyebrow">AI-Groom | Transformation Demo</span>
           <h1>Reserve your private demo.</h1>
           <p class="lead">We use your current booking flow, missed-call reality, and service mix to show exactly how AIgroom would operate inside your salon instead of forcing a generic product tour.</p>
         </div>
@@ -53,16 +53,16 @@
         </article>
         <article class="demo-card" data-reveal>
           <div class="step-indicator" data-step-bar><span class="is-current"></span><span></span><span></span></div>
-          <form class="demo-form" data-demo-form>
+          <form class="demo-form" data-demo-form data-lead-form data-success-href="/thank-you/">
             <div class="demo-step is-visible" data-step>
               <label>Owner name
-                <input type="text" name="ownerName" required placeholder="Elena Vance">
+                <input type="text" name="name" required placeholder="Elena Vance">
               </label>
               <label>Salon name
-                <input type="text" name="salonName" required placeholder="Velvet Paw Studio">
+                <input type="text" name="salon_name" required placeholder="Velvet Paw Studio">
               </label>
               <label>Number of groomers
-                <select name="teamSize" required>
+                <select name="team_size" required>
                   <option value="">Select</option>
                   <option>1-2</option>
                   <option>3-5</option>
@@ -73,10 +73,10 @@
             </div>
             <div class="demo-step" data-step>
               <label>Current booking system
-                <input type="text" name="bookingSystem" required placeholder="GlossGenius, Gingr, Square, manual mix">
+                <input type="text" name="booking_system" required placeholder="GlossGenius, Gingr, Square, manual mix">
               </label>
               <label>Main friction today
-                <select name="painPoint" required>
+                <select name="interest" required>
                   <option value="">Select</option>
                   <option>Missed calls</option>
                   <option>No-shows and reminders</option>
@@ -86,7 +86,7 @@
                 </select>
               </label>
               <label>Anything important we should know?
-                <textarea name="notes" rows="4" placeholder="Breed mix, premium positioning, front-desk structure, location count"></textarea>
+                <textarea name="message" rows="4" placeholder="Location count, service mix, premium positioning, front-desk structure"></textarea>
               </label>
             </div>
             <div class="demo-step" data-step>
@@ -103,7 +103,7 @@
                 </select>
               </label>
               <label>Monthly inbound calls
-                <input type="number" name="monthlyCalls" min="20" max="5000" required placeholder="280">
+                <input type="number" name="monthly_calls" min="20" max="5000" required placeholder="280">
               </label>
             </div>
             <div class="demo-nav">
@@ -111,6 +111,7 @@
               <button class="button-ghost" type="button" data-next-step>Next</button>
               <button class="button" type="submit" data-submit-step hidden>Reserve my demo</button>
             </div>
+            <input type="hidden" name="form_source" value="Software Demo">
             <div class="helper" data-form-status>We only use this info to tailor the session.</div>
           </form>
         </article>

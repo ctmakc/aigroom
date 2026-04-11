@@ -1,0 +1,91 @@
+{
+  "name": "AIgroom site inbound leads",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "aigroom-lead-inbound-v1",
+        "httpMethod": "POST",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "d6f2ce6e-8f8f-4971-b899-65f77f713f63",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ],
+      "webhookId": "aigroom-lead-inbound-v1"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const body = $json.body || $json;\nconst safe = (value) => String(value ?? '').trim();\nconst clean = (value) => safe(value).slice(0, 4000);\nconst email = clean(body.email).toLowerCase();\nconst source = clean(body.form_source || body.page_title || 'Site form');\nconst contactName = clean(body.name || body.owner_name || 'Unknown contact');\nconst subject = `[AIgroom] ${source} | ${contactName}`;\nconst extraFields = [\n  ['Booking system', clean(body.booking_system)],\n  ['Preferred demo window', clean(body.timeWindow || body.time_window)],\n  ['Monthly inbound calls', clean(body.monthly_calls)],\n  ['Goals', clean(body.goals)],\n  ['Main friction', clean(body.interest || body.focus_area)],\n  ['Website', clean(body.website)]\n].filter(([, value]) => value);\nconst lines = [\n  `Source: ${source}`,\n  `Name: ${contactName}`,\n  `Email: ${email || '-'}`,\n  `Salon: ${clean(body.salon_name || body.company) || '-'}`,\n  `Team size: ${clean(body.team_size || body.team || body.employees) || '-'}`,\n  `Page URL: ${clean(body.page_url) || '-'}`,\n  `Page title: ${clean(body.page_title) || '-'}`,\n  `Submitted at: ${clean(body.submitted_at) || new Date().toISOString()}`,\n  ...extraFields.map(([label, value]) => `${label}: ${value}`),\n  '',\n  'Message / notes:',\n  clean(body.message || body.notes || body.goals) || '-'\n];\nconst htmlFields = extraFields.map(([label, value]) => `<p><strong>${label}:</strong> ${value}</p>`).join('');\nconst html = `\n  <h2>New AIgroom inbound lead</h2>\n  <p><strong>Source:</strong> ${source || '-'}</p>\n  <p><strong>Name:</strong> ${contactName || '-'}</p>\n  <p><strong>Email:</strong> ${email || '-'}</p>\n  <p><strong>Salon:</strong> ${clean(body.salon_name || body.company) || '-'}</p>\n  <p><strong>Team size:</strong> ${clean(body.team_size || body.team || body.employees) || '-'}</p>\n  <p><strong>Page URL:</strong> ${clean(body.page_url) || '-'}</p>\n  <p><strong>Submitted at:</strong> ${clean(body.submitted_at) || new Date().toISOString()}</p>\n  ${htmlFields}\n  <hr />\n  <p><strong>Message / notes</strong></p>\n  <p>${(clean(body.message || body.notes || body.goals) || '-').replace(/\\n/g, '<br>')}</p>\n`;\nreturn {\n  fromEmail: 'info@clawhlp.com',\n  toEmail: 'ctmakc@gmail.com',\n  replyTo: email || undefined,\n  subject,\n  text: lines.join('\\n'),\n  html\n};"
+      },
+      "id": "447a80ba-8f41-4429-a620-dd1f09cbaf4e",
+      "name": "Build Lead Email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $json.fromEmail }}",
+        "toEmail": "={{ $json.toEmail }}",
+        "subject": "={{ $json.subject }}",
+        "text": "={{ $json.text }}",
+        "html": "={{ $json.html }}",
+        "options": {
+          "replyTo": "={{ $json.replyTo }}"
+        }
+      },
+      "id": "79407f38-0b08-462b-b823-0d700c4d2634",
+      "name": "Send Lead Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        760,
+        300
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "MAa7BIoEoegLJnhu",
+          "name": "SMTP clawhlp.com"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Build Lead Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Lead Email": {
+      "main": [
+        [
+          {
+            "node": "Send Lead Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  }
+}
