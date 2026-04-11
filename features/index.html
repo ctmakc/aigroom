@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIgroom | Features & ROI</title>
+  <meta name="description" content="Explore AIgroom's AI receptionist, review automation, rebooking engine, and ROI model for grooming salons.">
+  <link rel="canonical" href="https://aigroom.pages.dev/features/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="features">
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
+      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links" data-nav-links>
+        <a href="/" data-page-link="home">Home</a>
+        <a href="/services/" data-page-link="services">Services</a>
+        <a href="/features/" data-page-link="features">Features & ROI</a>
+        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
+        <a href="/demo/" data-page-link="demo">Software Demo</a>
+        <a href="/team/" data-page-link="team">Team</a>
+        <a href="/contact/" data-page-link="contact">Contact</a>
+      </nav>
+      <div class="nav-actions"><a class="button" href="/demo/">Book a Demo</a></div>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="shell">
+        <div class="section-panel" data-reveal>
+          <span class="eyebrow">AI-Groom | Features & ROI</span>
+          <h1>The stack that turns front-desk demand into a repeatable revenue loop.</h1>
+          <p class="lead">The system is modular. Salons can start with missed-call rescue and expand into reviews, rebooking, and operator analytics when the economics are obvious.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="shell feature-grid">
+        <article class="grid-card" data-reveal>
+          <span class="kicker">AI receptionist</span>
+          <h3>24/7 booking coverage</h3>
+          <p>After-hours calls and busy-time messages convert into guided booking conversations instead of abandoned intent.</p>
+        </article>
+        <article class="grid-card" data-reveal>
+          <span class="kicker">Review prompts</span>
+          <h3>Reputation automation</h3>
+          <p>Post-groom review requests fire automatically after strong appointments, while lower-satisfaction cases get routed to recovery first.</p>
+        </article>
+        <article class="grid-card" data-reveal>
+          <span class="kicker">Rebooking engine</span>
+          <h3>Cadence-aware retention</h3>
+          <p>Each pet can have a recommended revisit rhythm tied to service history and coat type rather than one generic reminder blast.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="shell section-heading" data-reveal>
+        <span class="eyebrow">ROI model</span>
+        <h2>Estimate what front-desk leakage is costing your salon right now.</h2>
+        <p>Use a realistic model based on monthly inbound calls, average ticket value, current answer rate, and rebooking discipline.</p>
+      </div>
+      <div class="shell calculator" data-roi-calculator data-reveal>
+        <div class="calculator-controls">
+          <div class="field-grid">
+            <label>Monthly inbound calls
+              <input type="number" name="calls" min="40" max="2000" step="10" value="280">
+            </label>
+            <label>Average appointment value
+              <input type="number" name="ticket" min="30" max="500" step="5" value="95">
+            </label>
+            <label>Current live answer rate
+              <input type="range" name="answerRate" min="35" max="100" value="67">
+            </label>
+            <label>Current rebooking rate
+              <input type="range" name="rebookRate" min="5" max="80" value="28">
+            </label>
+          </div>
+        </div>
+        <div class="calculator-results">
+          <div class="roi-kpi">
+            <strong data-roi="missed">0</strong>
+            <p>calls likely missed this month</p>
+          </div>
+          <div class="roi-kpi">
+            <strong data-roi="recovered">0</strong>
+            <p>appointments AIgroom can realistically recover</p>
+          </div>
+          <div class="roi-kpi">
+            <strong data-roi="revenue">$0</strong>
+            <p>additional revenue opportunity</p>
+          </div>
+          <div class="roi-kpi">
+            <strong data-roi="hours">0 hrs</strong>
+            <p>admin time returned to the team</p>
+          </div>
+          <div class="bar-chart">
+            <div class="bar"><span>Review momentum</span><div class="bar-meter"><span data-bar="reviews" style="width:40%"></span></div></div>
+            <div class="bar"><span>Recovery efficiency</span><div class="bar-meter"><span data-bar="recovery" style="width:40%"></span></div></div>
+            <div class="bar"><span>Retention quality</span><div class="bar-meter"><span data-bar="retention" style="width:40%"></span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-card">
+      <div class="footer-grid">
+        <div><h3>AIgroom</h3><p>Built for grooming salons that want better economics without a heavier front desk.</p></div>
+        <div><h3>Next</h3><div class="footer-links"><a href="/solutions/">B2B Solutions</a><a href="/demo/">Software Demo</a><a href="/contact/">Contact</a></div></div>
+        <div><h3>Legal</h3><div class="footer-links"><a href="/privacy/">Privacy</a></div></div>
+      </div>
+    </div>
+  </footer>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f9ff"/>
+      <stop offset="100%" stop-color="#e7edff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1020" cy="120" r="130" fill="#98ffd9" opacity=".5"/>
+  <circle cx="150" cy="480" r="180" fill="#8523dd" opacity=".14"/>
+  <rect x="80" y="72" width="180" height="180" rx="42" fill="#8523dd"/>
+  <text x="120" y="188" font-family="Arial, sans-serif" font-size="108" fill="#fff">AI</text>
+  <text x="80" y="334" font-family="Arial, sans-serif" font-size="94" fill="#2d333b">AIgroom</text>
+  <text x="80" y="404" font-family="Arial, sans-serif" font-size="34" fill="#5a5f68">The AI operating system for modern pet grooming salons</text>
+  <text x="80" y="478" font-family="Arial, sans-serif" font-size="26" fill="#6500b2">Recover missed calls. Rebook on time. Grow without phone chaos.</text>
+</svg>

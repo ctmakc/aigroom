@@ -1,0 +1,77 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const dist = path.join(root, "dist");
+const siteUrl = (process.env.VITE_SITE_URL || "https://aigroom.pages.dev").replace(/\/$/, "");
+const apexHost = process.env.VITE_APEX_HOST || "aigroom.pages.dev";
+const canonicalHost = process.env.VITE_CANONICAL_HOST || "aigroom.pages.dev";
+const redirectSnippet = apexHost === canonicalHost
+  ? ""
+  : `    <script>\n      if (window.location.hostname === "${apexHost}") {\n        window.location.replace("https://${canonicalHost}" + window.location.pathname + window.location.search + window.location.hash);\n      }\n    </script>\n`;
+const htmlPages = [
+  "",
+  "services",
+  "features",
+  "solutions",
+  "demo",
+  "contact",
+  "team",
+  "before-after",
+  "privacy",
+  "thank-you"
+];
+
+fs.rmSync(dist, { recursive: true, force: true });
+fs.mkdirSync(dist, { recursive: true });
+
+copyHtmlFile("index.html", "index.html");
+for (const page of htmlPages.filter(Boolean)) {
+  copyHtmlFile(path.join(page, "index.html"), path.join(page, "index.html"));
+}
+copyDir("public", dist);
+
+const robots = `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`;
+fs.writeFileSync(path.join(dist, "robots.txt"), robots);
+
+const urls = htmlPages
+  .map((page) => {
+    const suffix = page ? `/${page}/` : "/";
+    const priority = page === "" ? "1.0" : page === "demo" || page === "features" || page === "contact" ? "0.9" : "0.7";
+    return `  <url>\n    <loc>${siteUrl}${suffix}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+  })
+  .join("\n");
+
+const sitemap =
+  `<?xml version="1.0" encoding="UTF-8"?>\n` +
+  `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
+
+console.log(`Built AIgroom into ${dist}`);
+
+function copyHtmlFile(from, to) {
+  const src = path.join(root, from);
+  const dst = path.join(dist, to);
+  const html = fs.readFileSync(src, "utf8");
+  const result = redirectSnippet && html.includes("</head>")
+    ? html.replace("</head>", `${redirectSnippet}</head>`)
+    : html;
+  fs.mkdirSync(path.dirname(dst), { recursive: true });
+  fs.writeFileSync(dst, result);
+}
+
+function copyDir(from, to) {
+  const src = path.join(root, from);
+  if (!fs.existsSync(src)) return;
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const srcPath = path.join(src, entry.name);
+    const dstPath = path.join(to, entry.name);
+    if (entry.isDirectory()) {
+      fs.mkdirSync(dstPath, { recursive: true });
+      copyDir(path.join(from, entry.name), dstPath);
+    } else {
+      fs.mkdirSync(path.dirname(dstPath), { recursive: true });
+      fs.copyFileSync(srcPath, dstPath);
+    }
+  }
+}
