@@ -8,7 +8,7 @@ const mime = require('mime')
 
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || 'f50028dd4cf34f44f4ce84b6d9b8f476'
 const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN
-const PROJECT_NAME = process.env.CF_PAGES_PROJECT || process.env.CLOUDFLARE_PAGES_PROJECT || 'ixia-online'
+const PROJECT_NAME = process.env.CF_PAGES_PROJECT || process.env.CLOUDFLARE_PAGES_PROJECT || process.env.npm_package_name || 'aigroom'
 const BRANCH = process.env.CF_PAGES_BRANCH || 'main'
 const DIST_DIR = path.resolve(process.argv[2] || 'dist')
 const API_BASE = 'https://api.cloudflare.com/client/v4'
@@ -191,7 +191,7 @@ async function main() {
   const deployment = await createDeployment(manifest)
   console.log(`deployment_id=${deployment.id}`)
   const finalDeployment = await pollDeployment(deployment.id)
-  console.log(`url=https://${finalDeployment.url}`)
+  console.log(`url=${finalDeployment.url}`)
   if (finalDeployment.aliases?.length) {
     console.log(`aliases=${finalDeployment.aliases.join(',')}`)
   }
