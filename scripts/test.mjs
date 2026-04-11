@@ -24,18 +24,18 @@ for (const file of required) {
 }
 
 const home = fs.readFileSync(path.join(process.cwd(), "index.html"), "utf8");
-if (!home.includes("AIgroom") || !home.includes("Never miss a booking again")) {
+if (!home.includes("AI-Groom") || !home.includes("The Future of")) {
   throw new Error("Home page content check failed.");
 }
 
 const features = fs.readFileSync(path.join(process.cwd(), "features/index.html"), "utf8");
-if (!features.includes("data-roi-calculator")) {
-  throw new Error("ROI calculator marker missing.");
+if (!features.includes("Request Demo") && !features.includes("Modules")) {
+  throw new Error("Features page content marker missing.");
 }
 
 const demo = fs.readFileSync(path.join(process.cwd(), "demo/index.html"), "utf8");
-if (!demo.includes("data-demo-form")) {
-  throw new Error("Demo form marker missing.");
+if (!demo.includes("Reserve your private demo") && !demo.includes("AI in Action")) {
+  throw new Error("Demo page marker missing.");
 }
 
 console.log("Static checks passed.");

@@ -1,80 +1,275 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | Contact Us</title>
-  <meta name="description" content="Contact AIgroom for salon automation, platform fit, and partnership conversations.">
-  <link rel="canonical" href="https://aigroom.pages.dev/contact/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-dim": "#005f48",
+                    "primary-container": "#d8b1ff",
+                    "surface": "#f8f9ff",
+                    "surface-container": "#ebeef6",
+                    "tertiary-container": "#dcacfb",
+                    "on-error-container": "#68001f",
+                    "primary-dim": "#7803d0",
+                    "outline": "#767b84",
+                    "surface-dim": "#d4dae6",
+                    "on-tertiary-container": "#50286c",
+                    "surface-variant": "#dee3ed",
+                    "secondary-fixed-dim": "#89f0cb",
+                    "error-container": "#f76a80",
+                    "on-secondary-fixed": "#004f3b",
+                    "secondary-container": "#98ffd9",
+                    "tertiary-fixed-dim": "#cd9eec",
+                    "on-surface-variant": "#5a5f68",
+                    "on-secondary-container": "#00634b",
+                    "surface-container-low": "#f1f3fa",
+                    "surface-container-high": "#e4e8f2",
+                    "surface-tint": "#8523dd",
+                    "on-secondary": "#e5fff2",
+                    "inverse-on-surface": "#9b9da2",
+                    "error-dim": "#770326",
+                    "tertiary-dim": "#6a4187",
+                    "error": "#ac3149",
+                    "primary-fixed": "#d8b1ff",
+                    "secondary-fixed": "#98ffd9",
+                    "on-background": "#2d333b",
+                    "on-surface": "#2d333b",
+                    "secondary": "#006c53",
+                    "on-primary-fixed-variant": "#6500b2",
+                    "surface-bright": "#f8f9ff",
+                    "tertiary": "#774d94",
+                    "inverse-primary": "#b56eff",
+                    "on-secondary-fixed-variant": "#006e54",
+                    "on-tertiary": "#fff6fd",
+                    "outline-variant": "#adb2bc",
+                    "on-tertiary-fixed": "#390f55",
+                    "primary": "#8523dd",
+                    "primary-fixed-dim": "#ce9fff",
+                    "on-primary-container": "#59009d",
+                    "on-error": "#fff7f7",
+                    "on-primary-fixed": "#3c006d",
+                    "tertiary-fixed": "#dcacfb",
+                    "surface-container-highest": "#dee3ed",
+                    "inverse-surface": "#0b0e12",
+                    "background": "#f8f9ff",
+                    "on-tertiary-fixed-variant": "#593176",
+                    "on-primary": "#fff6ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Lexend"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Lexend', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .neon-glow {
+            box-shadow: 0 20px 50px rgba(133, 35, 221, 0.08);
+        }
+    </style>
+
+<link rel="stylesheet" href="/styles.css">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="contact">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions"><a class="button" href="/demo/">Book a Demo</a></div>
-    </div>
-  </header>
-  <main>
-    <section class="page-hero">
-      <div class="shell">
-        <div class="section-panel" data-reveal>
-          <span class="eyebrow">AI-Groom | Contact Us</span>
-          <h1>Talk to the team behind the automation layer.</h1>
-          <p class="lead">If you need pricing clarity, platform-fit guidance, or want to understand whether your salon is a good match, start here.</p>
-        </div>
-      </div>
-    </section>
-    <section>
-      <div class="shell two-up">
-        <article class="section-panel" data-reveal>
-          <span class="kicker">Direct paths</span>
-          <h3>Choose the fastest route</h3>
-          <ul class="check-list">
-            <li><strong>Sales and demos:</strong> use the software demo page for tailored walkthroughs.</li>
-            <li><strong>Partnerships:</strong> ask about booking-stack integrations and operator rollouts.</li>
-            <li><strong>Implementation questions:</strong> share your current systems and team size.</li>
-          </ul>
-        </article>
-        <article class="section-panel" data-reveal>
-          <span class="kicker">Contact channels</span>
-          <h3>Response rhythm</h3>
-          <ul class="bullet-list">
-            <li>Email: hello@aigroom.ai</li>
-            <li>Operator inquiries: partners@aigroom.ai</li>
-            <li>Response time: within 4 business hours on weekdays</li>
-          </ul>
-          <div class="hero-actions" style="margin-top:22px;">
-            <a class="button" href="/demo/">Reserve a demo</a>
-            <a class="button-ghost" href="mailto:hello@aigroom.ai">Email AIgroom</a>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div><h3>AIgroom</h3><p>Operational AI for grooming salons that want a calmer front desk and cleaner growth.</p></div>
-        <div><h3>More</h3><div class="footer-links"><a href="/services/">Services</a><a href="/features/">Features & ROI</a><a href="/team/">Team</a></div></div>
-        <div><h3>Legal</h3><div class="footer-links"><a href="/privacy/">Privacy</a></div></div>
-      </div>
-    </div>
-  </footer>
-  <script src="/app.js" type="module"></script>
-</body>
-</html>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar (Shared Component Execution) -->
+<nav class="fixed top-0 w-full z-50 bg-white/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-purple-600">AI-Groom</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Lexend'] font-medium text-sm tracking-tight text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+<a class="font-['Lexend'] font-medium text-sm tracking-tight text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Gallery</a>
+<a class="font-['Lexend'] font-medium text-sm tracking-tight text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/services/">Services</a>
+<a class="font-['Lexend'] font-medium text-sm tracking-tight text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/team/">About</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2 rounded-full font-headline font-bold text-sm hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20">
+                Book Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero & Contact Section -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Left Column: Content & Info -->
+<div class="space-y-12">
+<div class="space-y-6">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-container/30 text-primary font-bold text-xs tracking-widest uppercase">Contact Us</span>
+<h1 class="text-5xl md:text-7xl font-black text-on-surface tracking-tighter leading-[0.9]">
+                        Ready to <span class="text-primary">Upgrade</span> Your Salon?
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-lg font-body leading-relaxed">
+                        Join the future of pet care with our high-fidelity AI management suite. Precision tools for elite grooming businesses.
+                    </p>
+</div>
+<!-- Office Address (Silicon Valley Vibe) -->
+<div class="p-8 rounded-xl bg-surface-container-low space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">HQ Operations</h3>
+<p class="text-on-surface-variant font-body">Palo Alto Tech Corridor</p>
+</div>
+</div>
+<div class="pl-16 space-y-1">
+<p class="font-body text-on-surface font-semibold">455 University Avenue</p>
+<p class="font-body text-on-surface-variant">Palo Alto, CA 94301</p>
+<p class="font-body text-on-surface-variant">Silicon Valley, USA</p>
+</div>
+<div class="pt-4 flex gap-4">
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                            View on Map <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Book a Demo CTA -->
+<div class="glass-card p-10 rounded-xl border border-white/20 flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="font-headline font-bold text-2xl">Want to see AI in action?</h3>
+<p class="text-on-surface-variant font-body">Get a 15-minute personalized tour.</p>
+</div>
+<button class="relative z-10 bg-secondary text-on-secondary px-8 py-4 rounded-full font-headline font-extrabold shadow-xl hover:bg-secondary-dim transition-colors whitespace-nowrap">
+                        Book a Demo
+                    </button>
+<!-- Decorative element -->
+<div class="absolute -right-12 -top-12 w-32 h-32 bg-primary/10 blur-3xl rounded-full"></div>
+</div>
+</div>
+<!-- Right Column: Form -->
+<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-2xl shadow-primary/5 relative">
+<!-- Float 3D asset decoration -->
+<div class="absolute -top-10 -right-10 hidden xl:block">
+<div class="w-32 h-32 rounded-full bg-white glass-card flex items-center justify-center shadow-2xl overflow-hidden p-2">
+<img class="w-full h-full object-cover rounded-full" data-alt="Close-up of professional grooming scissors and a brush on a clean white aesthetic surface with soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0JHc3UTriIbeJqvCPuJtrF63FUE8J6ymsJX2MTDZRVcytf_S6Y-MSx10WijAVyBUhzn-bDBk9PpeYppsypZQtDABIurwpvBowGameHQfGszCdO6IPED19uDLSdJ8sBIPqY7Hta7CoZPK-cgkJRV6WiNcD1t7O_TOjS_ECQa3PsNQfMu1ktxM3IZCUBze6kIveR25Awi0w8NwuStvSAwR617V4jtz6WP5J7dzcmjQOCY4hIjXmMGenY9IzT3eJ8r9HTxoXFELwFA"/>
+</div>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Name</label>
+<input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Email</label>
+<input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="john@salon.ai" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Salon Name</label>
+<input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="The Neon Paw" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Website (Optional)</label>
+<input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="www.your-salon.com" type="url"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Number of Employees</label>
+<select class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all appearance-none">
+<option>1-5 Specialists</option>
+<option>6-15 Specialists</option>
+<option>15+ Enterprise</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-headline font-semibold text-sm text-on-surface-variant">Describe your salon and your goals</label>
+<textarea class="w-full px-6 py-5 rounded-xl bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="How can AI help you grow?" rows="4"></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-5 rounded-full font-headline font-black text-lg shadow-lg shadow-primary/30 hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                        Get Your Custom Quote
+                    </button>
+<p class="text-center text-xs text-on-surface-variant font-body">
+                        By submitting, you agree to our <a class="underline" href="/privacy/">Privacy Policy</a> and <a class="underline" href="/privacy/">Terms of Service</a>.
+                    </p>
+</form>
+</div>
+</div>
+<!-- Bento Grid Trust Markers -->
+<section class="mt-32">
+<h2 class="text-3xl font-black tracking-tighter mb-12 text-center">Trusted by Industry <span class="text-primary">Innovators</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-surface-container-low p-8 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<div class="text-primary text-5xl font-black">99.8%</div>
+<div>
+<p class="font-headline font-bold text-xl">Uptime Guarantee</p>
+<p class="text-on-surface-variant font-body">Enterprise-grade cloud infrastructure for non-stop grooming ops.</p>
+</div>
+</div>
+<div class="bg-secondary-container p-8 rounded-xl aspect-square md:aspect-auto flex flex-col justify-end">
+<p class="font-headline font-bold text-xl text-on-secondary-container">12k+</p>
+<p class="text-on-secondary-container/80 font-body">Appointments automated monthly.</p>
+</div>
+<div class="bg-surface-container-highest p-8 rounded-xl aspect-square md:aspect-auto flex flex-col justify-end">
+<p class="font-headline font-bold text-xl">24/7</p>
+<p class="text-on-surface-variant font-body">Concierge tech support for your team.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component Execution) -->
+<footer class="bg-slate-50 border-t border-slate-100">
+<div class="max-w-7xl mx-auto px-8 py-16">
+<div class="flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="space-y-4 text-center md:text-left">
+<div class="font-['Lexend'] font-bold text-2xl text-slate-900">AI-Groom</div>
+<p class="text-slate-500 max-w-xs font-['Plus_Jakarta_Sans'] text-sm">
+                        Defining the next generation of pet service technology with neural-powered grooming precision.
+                    </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 font-['Plus_Jakarta_Sans'] text-sm hover:text-emerald-600 transition-colors" href="/privacy/">Privacy Policy</a>
+<a class="text-slate-500 font-['Plus_Jakarta_Sans'] text-sm hover:text-emerald-600 transition-colors" href="/privacy/">Terms of Service</a>
+<a class="text-slate-500 font-['Plus_Jakarta_Sans'] text-sm hover:text-emerald-600 transition-colors" href="/contact/">Contact</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-600 text-lg">share</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-600 text-lg">rocket_launch</span>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-slate-200 text-center">
+<p class="text-slate-400 font-['Plus_Jakarta_Sans'] text-xs">© 2024 AI-Groom. All rights reserved. Pawsitive AI Badge.</p>
+</div>
+</div>
+</footer>
+<script>
+  document.querySelectorAll("button").forEach((button) => {
+    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
+    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
+    else if (["contact", "sales contact"].includes(label)) go("/contact/");
+    else if (["view more transformations"].includes(label)) go("/before-after/");
+  });
+</script>
+</body></html>

@@ -1,78 +1,320 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | Before & After</title>
-  <meta name="description" content="See the operational before-and-after effect of AIgroom inside grooming salons.">
-  <link rel="canonical" href="https://aigroom.pages.dev/before-after/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI-Groom | Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "error-container": "#f76a80",
+                "outline": "#767b84",
+                "primary-fixed-dim": "#ce9fff",
+                "on-secondary-fixed": "#004f3b",
+                "on-surface-variant": "#5a5f68",
+                "inverse-on-surface": "#9b9da2",
+                "on-primary-container": "#59009d",
+                "error": "#ac3149",
+                "surface-container-low": "#f1f3fa",
+                "error-dim": "#770326",
+                "tertiary-dim": "#6a4187",
+                "primary": "#8523dd",
+                "on-tertiary-container": "#50286c",
+                "on-secondary-container": "#00634b",
+                "secondary-container": "#98ffd9",
+                "on-tertiary-fixed": "#390f55",
+                "primary-container": "#d8b1ff",
+                "tertiary": "#774d94",
+                "on-tertiary-fixed-variant": "#593176",
+                "tertiary-fixed-dim": "#cd9eec",
+                "on-secondary-fixed-variant": "#006e54",
+                "on-primary-fixed-variant": "#6500b2",
+                "secondary": "#006c53",
+                "surface-tint": "#8523dd",
+                "tertiary-container": "#dcacfb",
+                "background": "#f8f9ff",
+                "tertiary-fixed": "#dcacfb",
+                "surface-bright": "#f8f9ff",
+                "secondary-dim": "#005f48",
+                "surface": "#f8f9ff",
+                "surface-dim": "#d4dae6",
+                "secondary-fixed": "#98ffd9",
+                "inverse-surface": "#0b0e12",
+                "inverse-primary": "#b56eff",
+                "on-background": "#2d333b",
+                "surface-variant": "#dee3ed",
+                "on-tertiary": "#fff6fd",
+                "primary-dim": "#7803d0",
+                "on-primary": "#fff6ff",
+                "outline-variant": "#adb2bc",
+                "on-surface": "#2d333b",
+                "primary-fixed": "#d8b1ff",
+                "on-error-container": "#68001f",
+                "surface-container-high": "#e4e8f2",
+                "on-error": "#fff7f7",
+                "secondary-fixed-dim": "#89f0cb",
+                "surface-container": "#ebeef6",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#e5fff2"
+            },
+            "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Lexend"],
+                "body": ["Plus Jakarta Sans"],
+                "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+    </style>
+
+<link rel="stylesheet" href="/styles.css">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="before-after">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions"><a class="button" href="/demo/">Book a Demo</a></div>
-    </div>
-  </header>
-  <main>
-    <section class="page-hero">
-      <div class="shell">
-        <div class="section-panel" data-reveal>
-          <span class="eyebrow">AI-Groom | Before & After</span>
-          <h1>The transformation is operational before it is visual.</h1>
-          <p class="lead">AIgroom is not just a prettier dashboard. It changes how quickly leads get answered, how often clients rebook, and how much mental load sits on the front desk.</p>
-        </div>
-      </div>
-    </section>
-    <section>
-      <div class="shell two-up">
-        <article class="section-panel" data-reveal>
-          <span class="kicker">Before</span>
-          <h3>Intent scattered across calls, texts, sticky notes, and staff memory</h3>
-          <ul class="bullet-list">
-            <li>Callbacks happen only when someone has time.</li>
-            <li>Repeat clients slip because rebooking is manual.</li>
-            <li>Review requests depend on whoever remembers.</li>
-            <li>Owners find out about leaks only after a slow month.</li>
-          </ul>
-        </article>
-        <article class="section-panel" data-reveal>
-          <span class="kicker">After</span>
-          <h3>One responsive loop for booking, reminders, reviews, and rebooking</h3>
-          <ul class="check-list">
-            <li>Missed calls convert into live text rescue flows.</li>
-            <li>Each pet gets a smarter return cadence.</li>
-            <li>Great appointments fuel public reviews automatically.</li>
-            <li>Operators see bottlenecks before they turn into revenue loss.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div><h3>AIgroom</h3><p>Automation that changes salon operations in measurable ways.</p></div>
-        <div><h3>Explore</h3><div class="footer-links"><a href="/features/">Features & ROI</a><a href="/solutions/">B2B Solutions</a></div></div>
-        <div><h3>Start</h3><div class="footer-links"><a href="/demo/">Software Demo</a><a href="/contact/">Contact</a></div></div>
-      </div>
-    </div>
-  </footer>
-  <script src="/app.js" type="module"></script>
-</body>
-</html>
+<body class="bg-background font-body text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400 font-headline">AI-Groom</div>
+<div class="hidden md:flex items-center gap-8 font-headline font-medium text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1" href="/before-after/">Gallery</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/services/">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/team/">About</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2.5 rounded-full font-headline font-bold text-sm hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20">
+                Book Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<header class="mb-16 text-center">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold uppercase tracking-widest mb-6">Visual Portfolio</span>
+<h1 class="text-5xl md:text-7xl font-black font-headline text-on-surface tracking-tighter mb-6">The <span class="text-primary">Neon</span> Gallery</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl mx-auto font-body">Explore our AI-enhanced grooming transformations. High-precision styling for the modern canine companion.</p>
+</header>
+<!-- Filters Section -->
+<section class="flex flex-wrap justify-center gap-4 mb-12">
+<button class="px-6 py-2 rounded-full bg-primary text-white font-semibold text-sm shadow-lg shadow-primary/30">All Styles</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Cyber-Poodle</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Neon Terrier</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Glass-Bully</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Glitch-Shepherd</button>
+</section>
+<!-- Gallery Bento Grid -->
+<div class="bento-grid">
+<!-- Card 1: The Cyber-Poodle -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[40%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Messy curly white poodle with long overgrown fur looking unkempt in a neutral studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1j1YwWxWw6uK-ibe64pC4rfA2NT3u91jv4Hvbi2T_qRbR-xPIkkzBL4qOeC48q4oLKCiTyFyEERcDi-zAtdyPItPhpkHe_MKwXXkf1T_5qv5eB5TGvhy9t9wcpm0tDLYDUcYnJoqM6v6xNhWrRE53XugVc5jOBu-vqlrdK2VzDpow_N7t2yvjgsl72b-Qf_aA2ox9N2PSuG5qMjj5fQ7213tZdq3yy0ZT8Quh_ouTZ0584_YhkMkDfy5laij3NOqdG8emQa5meQ"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[60%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="Perfectly groomed poodle with geometric cyber styling, neon purple accessories and sleek white fur under vibrant studio lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyiIj2ub4oMDEkJAm-VTK2Nhl1Xp00cCICwpQv9tw8ev777Rv29v7MQVKT_M2TLsPmtrsxzOXxGJoTfuk6bn9O_3fBje_nSGKnrdgKwJzzvalpKMHQVP2RMWsV3pWj-87QmX8zStZ206K2kztDpydmWae2AdmIx5kp5qrAJ1jAtxxE_ZbNEMlfMVCTJX3OH431OK8xtntMJxfFsxe_axH4BNeqMcDNAZXnIXxbrrSFIgOa7SxOAXs8LILidGueImdl2L3rqCGzHw"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">The Cyber-Poodle</h3>
+<p class="text-sm text-on-surface-variant">Precision Sculpting + Neon Finish</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Neon Terrier -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[30%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Small scruffy terrier with matted brown fur and dusty coat in a casual home setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSXL1ZfqEvsypvqU8Annzt2L9mFFIqzX9S9G-epUNjpca3oyMEPBlsntj8ihBWobKl9ARVehboc386mFSj0mj-tvP72jRO4J4wuyp7t-16EYYf_rgk7zipK7L5rJP-eH84uQfzU34KwRRVuw3ORbDiyRv4dWKTDcwVsCJ7bP8gXN4L7p1gfh84QRa1r2pltTxBuZxgvy-s0appI5VwLx8FSRB14rIpA80mpxHo33G8H3NthlPoV7kCPzd3TkTWZAOj7qN_AmX59Q"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[70%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="Sharp groomed terrier with electric blue dyed accents on tail and ears, modern trim and polished look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU9V0dPSaZwGECIvExToSSBQTHZBrz42mcWopb5mIXB3NFuCUskkgbvMYs7UH5_YdM0RcHNYtdAMKxpt5ZwdUV2BIC7MfNwdJd9itEqpHuezYpgxIHgH3FDeibNoWAaYfEo_CKSCCC4VqGcRblrhAQDJZlWQutTIFXDUniCs9hDCNAkca3S2NiPhL3Vl5myUeJjNR-0NSZeQbM74gUt32uRnnA63ZlNje3v4pkLRdW2k8S6TjbScj268eH1kF8Rg2nFRTs-H9p1A"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Neon Terrier</h3>
+<p class="text-sm text-on-surface-variant">Vibrant Edge + Tactical Trim</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Chrome Golden -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[45%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Golden retriever with muddy paws and tangled long hair standing in a field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx3udzifm0rHvgLaw9nqJRscZTm0Sg1W0ks25LC7lGjuqa_7lx_Ri_fDuSgrw67NScJjbwHzw53yK8ADuuyV_FTlbby_lP1XdSFaXQIIypqxMgvIeHsXNaijwuiIxJuKsqQ6EzLvnRYgRKGFp_FQG-VFArtme3ow36og7UUwQXmUDfg2cmb1ILjqI0uT2zsdWUHUQNLwiSeD_XqtJa48gThAdJtX_vMGCpRtW6GBN71guuxJwldOxVG9Jvqg3wif5NMUgswak9lQ"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[55%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="Golden retriever with incredibly glossy, silk-like fur, futuristic glowing collar, and high-shine coat finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCMwKDnTVMxd-D1myWm_V2HXOYEoJjF_gfT7-oCkWdRXhpa2P8NQe-3GcNh2vJ-007nEf9GW8TDjV6IftzCFzm-r9k6S8NRS8CtQivT2HlwZiBGZ7u_4SZA3jaJ2bMQIv3a7tclwmb3qAQY0nPNyt18DsrY-nGDUEo5BbTZYgW01m2gKq33bWtY0fTIKTkNP0HTEGUsCZg9TMUFs-XohQwuU8vrjuNPnb6OjdKSFCXFbqwXYkDISxmwMVXXtdeedAqLagkD4SS8w"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Chrome Golden</h3>
+<p class="text-sm text-on-surface-variant">High-Gloss Silk Serum Treatment</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="sparkles">colors_spark</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Digital Doberman -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[20%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Doberman with flaky skin and dull coat in a sterile environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCII_wY2wAINRxFdsgpxiR7owYtbIMt_YlPaht3HU8UTkwjefSAF1d5vT5KEpgYUoOTBOxV0FoIAI2lGs8uX00SseBVjqVRNHAW-4fWo11BP2t86sy-XjZ9g1CjZZ08NAaUTgLajbB56CyJmSF0yowT_ajm7niR4ujpRY3MTRtEbjujqHgwPjHbbGlOQ3t--BhTeMDaDpg9Sqti4dn2W7ltu-j3nnwtPOP45iEib-mLQ3SSyCb1JFg2me6jMHUqEpsfbCjQJPbudw"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[80%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="Majestic Doberman with ultra-smooth obsidian black coat, muscular definition emphasized by lighting, and smart wearable accessories" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjElceAz5x_MhSgi-THjnVMFOUjEik_SmtqmaDItNwFzvgp-BYBJBa8t3xXPrxao4UYOWpabBp6Hi6gkzBGDwYrUtTZtzrcUDdCxRkqqddw7WUgayuIURWR1ianShp93ZVmuhybCo4b99Mo3aN4ubLnhHnWOf4BHpWkcD8a6DtCB71PcrwYsv-7MBYUZ_Wo-oWFkuL6LJ0_pLTzRMc38A-Jx3s-hPc6Jr7VYYRfonP_equPUyY0dvzgrgfgsg_F6TTqy4kJy5gGg"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Digital Doberman</h3>
+<p class="text-sm text-on-surface-variant">Structural Definition + Mineral Polish</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="shield">shield</span>
+</div>
+</div>
+</div>
+<!-- Card 5: Glitch Shepherd -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[40%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Shedding German Shepherd with clumps of fur and patchy coat looking tired" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm1eJ_WUZiBph6n6GKwvYuQu_wXojusYadZcMyw2RjXh1z73rMOSsG__hU--wT1u3_3XQ_xn8w0WVPZLRF4qv5fgflfMbHZl1lisFiVv1f1y0MBCrc7nsOhCRqXyFCdeX4IwGCOu3D7ibtxvuoqaTEXtAeJa2rrZ2qsdQkO3Nlighg2V7mzSs5m5MZUoUwdy6YkpKKaS9qJ9RMZ21UGRQ4edq7InLVaGQ4zbJdRnKDnU8PrdPn-OM9x0sQAeZCU5bszYysYbIOnw"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[60%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="German Shepherd with expertly deshedded coat, vibrant tan and black contrast, and futuristic light-up harness" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm1f_1r4qH8yiA0Ck2VaY7ZmANcniS9-urSHC9vjEugChm619qbskE9KDEjru0hdIIG3bIm82JMxT2iVzZ6_J4GcVCP_DHW_xKeDyU9QdJIDdOwrOmqlC4bFY-WFXee0wZvXWOunT80qpGgcGScwdVefYfFUDNSFTvot4u29uAQj9LeX3-FR9gA_tvDUOeLWuc7qlbew_5jbLRxL_TN-9pXzy2qWhIuWt9vsTzULi9_Ah2JsznPAjc21PQaKqia0MOxrlVdcU8Lg"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Glitch Shepherd</h3>
+<p class="text-sm text-on-surface-variant">Deep De-shedding + Aura Glow</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="speed">speed</span>
+</div>
+</div>
+</div>
+<!-- Card 6: Prism Pomeranian -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
+<div class="relative h-[450px] overflow-hidden flex">
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[35%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Overgrown Pomeranian looking like a round puffball with tangled hair hiding its face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdXPoX9DgWQY2NN6RjOYzgZOqDnn0mwPdVq0mE5yje-12UX7mE-Nx6-EiP9sLUw6EU2JQC4hqtFstqBPyReiqgP_NPH-bIBp1kvBV69Rwr_9tEPk5OKYtfYS8AqPlOihcvJrTEC5ixbtDO46RMCMAN9YTToL1ztvg1Z93NyfuUnfpREcpAaiR3Jf_C2DQ5VS1gLY6D3jOP-YwcyAhhmtgORgMVRqBziqeZZryw6a1I_ab4PsU3Z4MRnAKnN4oXIC3VWRE2cMCwsQ"/>
+<div class="absolute bottom-4 left-4 glass-card px-3 py-1 rounded-full text-[10px] font-bold text-on-surface uppercase tracking-widest z-10">Before</div>
+</div>
+<div class="w-1/2 h-full relative overflow-hidden group-hover:w-[65%] transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover border-l-2 border-white/20" data-alt="Perfectly spherical groomed Pomeranian with rainbow pastel iridescent highlights on its white fur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQEgxOO0P42-EmN9cSV3W3DmDtvOQacUVnvoQ35gPIXDEFSM0KvR_FFeH8gQ80vqSNXQZkGAg2ZhOVvz5xUtKOONdZGMjOzZy1UlFlQQPQTAX40gZuhZjIIzcd39kyCiiJmBtX9M9_1JV3R8zqZKsdhLJFye-oYp0DvIx7ZvuRCaKvuO46DhH_t7KAx8J7KJ5fer6cwyP8IP5DGQt1D21LM1knsZIhsaT6wGExjC--bQcX4Yc57P9ZoXira4mLAW8tvScRCc_WMw"/>
+<div class="absolute bottom-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest z-10">After</div>
+</div>
+</div>
+<div class="p-6 flex justify-between items-center bg-white">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Prism Pomeranian</h3>
+<p class="text-sm text-on-surface-variant">Cloud Shaping + Holographic Tint</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-20 text-center">
+<button class="px-10 py-4 rounded-xl border border-outline-variant/30 font-headline font-bold text-primary hover:bg-primary hover:text-white transition-all shadow-sm">
+                View More Transformations
+            </button>
+</div>
+</main>
+<!-- Success Stats / AI Insights Floating Card -->
+<section class="max-w-7xl mx-auto px-6 mb-20">
+<div class="glass-card p-12 rounded-xl flex flex-col md:flex-row justify-around items-center text-center gap-12">
+<div>
+<div class="text-4xl font-black font-headline text-primary mb-2">12,400+</div>
+<div class="text-on-surface-variant font-medium">Styles Generated</div>
+</div>
+<div class="w-px h-16 bg-outline-variant/20 hidden md:block"></div>
+<div>
+<div class="text-4xl font-black font-headline text-secondary mb-2">99.8%</div>
+<div class="text-on-surface-variant font-medium">Happiness Metric</div>
+</div>
+<div class="w-px h-16 bg-outline-variant/20 hidden md:block"></div>
+<div>
+<div class="text-4xl font-black font-headline text-on-tertiary-container mb-2">42</div>
+<div class="text-on-surface-variant font-medium">Breed Algorithms</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<span class="font-['Lexend'] font-bold text-slate-900 dark:text-white text-xl">AI-Groom</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-2 max-w-xs text-center md:text-left">Revolutionizing pet care through advanced AI styling and precision grooming technology.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6 font-['Plus_Jakarta_Sans'] text-sm">
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/privacy/">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/privacy/">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/contact/">Contact</a>
+</div>
+<div class="text-sm font-['Plus_Jakarta_Sans'] text-slate-500 dark:text-slate-400">
+                © 2024 AI-Groom. All rights reserved. Pawsitive AI Badge.
+            </div>
+</div>
+</footer>
+<script>
+  document.querySelectorAll("button").forEach((button) => {
+    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
+    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
+    else if (["contact", "sales contact"].includes(label)) go("/contact/");
+    else if (["view more transformations"].includes(label)) go("/before-after/");
+  });
+</script>
+</body></html>

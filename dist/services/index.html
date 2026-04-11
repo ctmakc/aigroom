@@ -1,117 +1,290 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | Services</title>
-  <meta name="description" content="See how AIgroom packages AI receptionist, missed-call recovery, review automation, and rebooking flows for grooming salons.">
-  <link rel="canonical" href="https://aigroom.pages.dev/services/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#f76a80",
+                    "outline": "#767b84",
+                    "primary-fixed-dim": "#ce9fff",
+                    "on-secondary-fixed": "#004f3b",
+                    "on-surface-variant": "#5a5f68",
+                    "inverse-on-surface": "#9b9da2",
+                    "on-primary-container": "#59009d",
+                    "error": "#ac3149",
+                    "surface-container-low": "#f1f3fa",
+                    "error-dim": "#770326",
+                    "tertiary-dim": "#6a4187",
+                    "primary": "#8523dd",
+                    "on-tertiary-container": "#50286c",
+                    "on-secondary-container": "#00634b",
+                    "secondary-container": "#98ffd9",
+                    "on-tertiary-fixed": "#390f55",
+                    "primary-container": "#d8b1ff",
+                    "tertiary": "#774d94",
+                    "on-tertiary-fixed-variant": "#593176",
+                    "tertiary-fixed-dim": "#cd9eec",
+                    "on-secondary-fixed-variant": "#006e54",
+                    "on-primary-fixed-variant": "#6500b2",
+                    "secondary": "#006c53",
+                    "surface-tint": "#8523dd",
+                    "tertiary-container": "#dcacfb",
+                    "background": "#f8f9ff",
+                    "tertiary-fixed": "#dcacfb",
+                    "surface-bright": "#f8f9ff",
+                    "secondary-dim": "#005f48",
+                    "surface": "#f8f9ff",
+                    "surface-dim": "#d4dae6",
+                    "secondary-fixed": "#98ffd9",
+                    "inverse-surface": "#0b0e12",
+                    "inverse-primary": "#b56eff",
+                    "on-background": "#2d333b",
+                    "surface-variant": "#dee3ed",
+                    "on-tertiary": "#fff6fd",
+                    "primary-dim": "#7803d0",
+                    "on-primary": "#fff6ff",
+                    "outline-variant": "#adb2bc",
+                    "on-surface": "#2d333b",
+                    "primary-fixed": "#d8b1ff",
+                    "on-error-container": "#68001f",
+                    "surface-container-high": "#e4e8f2",
+                    "on-error": "#fff7f7",
+                    "secondary-fixed-dim": "#89f0cb",
+                    "surface-container": "#ebeef6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#e5fff2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Lexend"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-glow {
+            box-shadow: 0 40px 60px -12px rgba(133, 35, 221, 0.08);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8f9ff;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Lexend', sans-serif;
+        }
+    </style>
+
+<link rel="stylesheet" href="/styles.css">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="services">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions"><a class="button" href="/demo/">Book a Demo</a></div>
-    </div>
-  </header>
-  <main>
-    <section class="page-hero">
-      <div class="shell">
-        <div class="section-panel" data-reveal>
-          <span class="eyebrow">AI-Groom | Services</span>
-          <h1>Operational services for salons that want automation without losing the human touch.</h1>
-          <p class="lead">We do not drop software on top of a broken front desk and hope for the best. Each service package combines workflow design, salon-specific scripting, and operator visibility so the experience feels polished to pet owners and practical to staff.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell pricing-grid">
-        <article class="tier" data-reveal>
-          <span class="kicker">Starter flow</span>
-          <h3>Missed-Call Recovery</h3>
-          <p>For salons that already get demand but lose it after busy windows.</p>
-          <div class="tier-price"><strong>$590</strong><span>setup</span></div>
-          <ul class="price-list">
-            <li>AI text rescue for unanswered calls</li>
-            <li>Service qualification and booking prompts</li>
-            <li>Daily missed-call dashboard summary</li>
-          </ul>
-        </article>
-        <article class="tier featured" data-reveal>
-          <span class="kicker">Most adopted</span>
-          <h3>Salon Growth Loop</h3>
-          <p>Full booking-to-rebooking automation for independent salons and boutique studios.</p>
-          <div class="tier-price"><strong>$1,250</strong><span>setup</span></div>
-          <ul class="price-list">
-            <li>AI receptionist logic</li>
-            <li>Reminder and no-show prevention flows</li>
-            <li>Review prompts and retention triggers</li>
-            <li>Monthly operator optimization review</li>
-          </ul>
-        </article>
-        <article class="tier" data-reveal>
-          <span class="kicker">Multi-location ops</span>
-          <h3>Operator Control Layer</h3>
-          <p>For groups that need channel visibility and location-level performance decisions.</p>
-          <div class="tier-price"><strong>Custom</strong><span>scoping</span></div>
-          <ul class="price-list">
-            <li>Location dashboards and routing logic</li>
-            <li>Unified review and rebooking analytics</li>
-            <li>Escalation playbooks for staff teams</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell section-heading" data-reveal>
-        <span class="eyebrow">What gets implemented</span>
-        <h2>Each package combines software, scripting, and salon reality.</h2>
-      </div>
-      <div class="shell feature-grid">
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Booking voice</span>
-          <h3>Assistant scripting</h3>
-          <p>We map your salon tone, pricing language, coat questions, and policy explanations so the system sounds credible from day one.</p>
-        </article>
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Retention logic</span>
-          <h3>Rebooking cadence</h3>
-          <p>Short-coat maintenance, doodle routines, premium spa services, and seasonal reminders can each trigger their own follow-up path.</p>
-        </article>
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Operator visibility</span>
-          <h3>Action dashboard</h3>
-          <p>Owners and managers see which flows are converting, where callbacks still need human rescue, and which locations are leaking demand.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div><h3>AIgroom</h3><p>AI software and workflow design for grooming salons.</p></div>
-        <div><h3>Explore</h3><div class="footer-links"><a href="/features/">Features & ROI</a><a href="/solutions/">B2B Solutions</a><a href="/before-after/">Before & After</a></div></div>
-        <div><h3>Talk to us</h3><div class="footer-links"><a href="/demo/">Software Demo</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></div></div>
-      </div>
-    </div>
-  </footer>
-  <script src="/app.js" type="module"></script>
-</body>
-</html>
+<body class="text-on-surface overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400">AI-Groom</div>
+<div class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Gallery</a>
+<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1" href="/services/">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/team/">About</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2 rounded-full font-bold text-sm Active: scale-95 transition-transform">
+                Book Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<header class="mb-20 text-center relative">
+<div class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/5 blur-[120px] rounded-full -z-10"></div>
+<h1 class="text-5xl md:text-7xl font-black tracking-tight text-on-surface mb-6">
+                Next-Gen <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Pet Wellness</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto font-medium">
+                We've merged advanced robotics and neural networks with deep pet empathy to redefine the grooming experience.
+            </p>
+</header>
+<!-- Services Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Service 1: Neural Style Matching (Featured) -->
+<div class="lg:col-span-8 group">
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl ambient-glow transition-all duration-500 hover:translate-y-[-4px]">
+<div class="aspect-[16/9] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="a high-tech dog salon where a golden retriever is scanned by soft purple lasers for facial shape analysis" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe4Gp-dWeRPQYpNJ86UJ_UE8jdpRiLJZgVm3SNeErkO7j_kax8EOugJ4ZBCZL3kRAj92ZzvSINPQKrFHfSjbMkfig2TX9vne6F0uzHw4bR32SOOjQkJTd02JcB3Pi-ByTjAR5RAKZocQuGH4hZjEMeAo5-AhyFCOuIFeqm49UuqQjp36t2YbV0ohXbQk0JVfz1WRd9we_94BZvTcf4vLDcQ543eCi3V2EJfVfZTtFTBgEAJmpnZpGUJrqbzbak9YJV2jGK6QQshg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+</div>
+<div class="p-8 md:p-12 relative">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+<span class="px-4 py-1.5 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-widest uppercase">Neural Engine V2.1</span>
+<div class="flex items-baseline gap-1 bg-surface-container-high px-4 py-2 rounded-full">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-tighter">Credits</span>
+<span class="text-2xl font-black text-primary">145</span>
+<span class="text-xs text-on-surface-variant">/session</span>
+</div>
+</div>
+<h2 class="text-3xl md:text-4xl font-extrabold mb-4">Neural Style Matching</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8 max-w-xl">
+                            Our proprietary vision AI analyzes 42 unique skeletal points on your dog's face and body to recommend the mathematically perfect aesthetic cut.
+                        </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3 text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+                                3D Volumetric Mapping
+                            </li>
+<li class="flex items-center gap-3 text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span>
+                                Predictive Trend Analysis
+                            </li>
+</ul>
+<button class="bg-primary text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-primary-dim transition-all group/btn">
+                            Initialize Scan
+                            <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Service 2: Ozone Tech Spa -->
+<div class="lg:col-span-4 h-full">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col h-full border border-outline-variant/10">
+<div class="mb-8 rounded-lg overflow-hidden bg-white aspect-square relative">
+<img class="w-full h-full object-cover" data-alt="close up of bubbling turquoise water with digital readouts of oxygen levels and temperature on a glass screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJl-mZE_AFGKBQ1ux3uwYkH2La0RZW9_i5I7c_2oEcJ_21WERhb_kCtVA5BaLTPQHDyHmO8mCivlzu4q1bDNFAMu1W33oPG0tY8Rg3a1Bxp8obivvMkogBJFwcOmzXc7OJkYH2SjxAILHEMU4Y3EigAH3-_vvsDZGlIegx0-y4RVDVv29omn8dIo2rwFKOomCLxuqT_IFgpUWmnG1c0eyN2VOkL4rxSTo4XXSKG8MSPj7AOs62TlBrFqQZ8TZqOudXdIpB3odv5Q"/>
+<div class="absolute top-4 right-4 glass-card px-3 py-1 rounded-full border border-white/20">
+<span class="flex items-center gap-1 text-secondary text-xs font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="medical_services" data-weight="fill" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+                                HEALTH CARE
+                            </span>
+</div>
+</div>
+<h3 class="text-2xl font-bold mb-4">Ozone Tech Spa</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">
+                        Nano-bubble oxygen therapy paired with real-time skin hydration monitoring. The pinnacle of therapeutic hygiene.
+                    </p>
+<div class="mt-auto">
+<div class="flex items-center justify-between mb-6 pb-6 border-b border-outline-variant/20">
+<span class="text-sm font-bold text-on-surface-variant uppercase">Tech Fee</span>
+<span class="text-2xl font-black text-secondary">$89.00</span>
+</div>
+<button class="w-full bg-secondary text-on-secondary px-6 py-4 rounded-full font-bold flex justify-center items-center gap-2 hover:bg-secondary-dim transition-all">
+                            Configure Spa
+                        </button>
+</div>
+</div>
+</div>
+<!-- Service 3: Smart Trimming (Wide Card) -->
+<div class="lg:col-span-12">
+<div class="glass-card rounded-xl p-8 md:p-12 border border-white/30 flex flex-col md:flex-row gap-12 items-center ambient-glow">
+<div class="flex-1 space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="precision_manufacturing">precision_manufacturing</span>
+</div>
+<span class="text-primary font-bold tracking-widest text-xs uppercase">Robotic Precision</span>
+</div>
+<h2 class="text-4xl font-extrabold tracking-tight">Smart Trimming</h2>
+<p class="text-on-surface-variant text-lg">
+                            Utilizing robotic-assisted stabilizing arms, our groomers achieve micro-precision cuts that are physically impossible with standard shears. Perfect for high-detail breeds.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<div class="bg-surface-container-high px-6 py-3 rounded-xl border border-primary/5">
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mb-1">Single Session</p>
+<p class="text-2xl font-black text-on-surface">$120<span class="text-xs font-medium">.50</span></p>
+</div>
+<div class="bg-primary px-6 py-3 rounded-xl border border-primary-fixed-dim/20 shadow-lg shadow-primary/20">
+<p class="text-[10px] text-on-primary-container font-bold uppercase tracking-widest mb-1">Pro Member</p>
+<p class="text-2xl font-black text-white">$95<span class="text-xs font-medium">.00</span></p>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full md:w-auto h-80 rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="stylized macro shot of grooming shears with a neon purple glow reflected on the metallic surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqYk9Pkzg6z5msAvyqYdpVXdVcFB-UyKvvjq8YHOTWniINnrli1KTLnwnTd5MmdlS9QRiHOmiO-faiweMPl9PIXebOUOIT3rOa7Y62cd0Jw-bWsxbOs9LVpT20ciVgN-sq841b7cxaicDGh22MW6ZaMnYEY-HsSzlTakN7OpgaDUAMVZuQWo_OieWCC6BM9TnX9exZBZBd1Gm_Hr2940lKCzGoZcxYwhNcp3W1HJL1hLHaTYGhetb3oZb7yLDSMt60u4Hl6x6pcw"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Add-on Quick Grid -->
+<section class="mt-32">
+<h3 class="text-3xl font-black mb-12 text-center">Digital Add-Ons</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Addon Item -->
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="monitoring">monitoring</span>
+<h4 class="font-bold text-sm mb-2">Vitals Tracking</h4>
+<p class="text-2xl font-black text-primary">$15</p>
+</div>
+<!-- Addon Item -->
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="videocam">videocam</span>
+<h4 class="font-bold text-sm mb-2">Live Stream</h4>
+<p class="text-2xl font-black text-primary">$12</p>
+</div>
+<!-- Addon Item -->
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="scent">fragrance</span>
+<h4 class="font-bold text-sm mb-2">AI Fragrance</h4>
+<p class="text-2xl font-black text-primary">$20</p>
+</div>
+<!-- Addon Item -->
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="brush">brush</span>
+<h4 class="font-bold text-sm mb-2">Sonic Brush</h4>
+<p class="text-2xl font-black text-primary">$18</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="font-['Lexend'] font-bold text-slate-900 dark:text-white text-xl">AI-Groom</div>
+<div class="flex gap-8 font-['Plus_Jakarta_Sans'] text-sm">
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/privacy/">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/privacy/">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors" href="/contact/">Contact</a>
+</div>
+<div class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm text-center md:text-right">
+                © 2024 AI-Groom. All rights reserved. Pawsitive AI Badge.
+            </div>
+</div>
+</footer>
+<!-- Floating UI Element -->
+<div class="fixed bottom-8 right-8 z-40 md:hidden">
+<button class="bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center ambient-glow shadow-2xl">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+<script>
+  document.querySelectorAll("button").forEach((button) => {
+    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
+    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
+    else if (["contact", "sales contact"].includes(label)) go("/contact/");
+    else if (["view more transformations"].includes(label)) go("/before-after/");
+  });
+</script>
+</body></html>

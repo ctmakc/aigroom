@@ -1,291 +1,354 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | AI software for grooming salons</title>
-  <meta name="description" content="AIgroom helps grooming salons capture missed calls, automate rebooking, drive reviews, and run a calmer front desk with AI-native workflows.">
-  <link rel="canonical" href="https://aigroom.pages.dev/">
-  <meta property="og:title" content="AIgroom | AI software for grooming salons">
-  <meta property="og:description" content="The AI-native growth and front-desk system for modern pet grooming salons.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://aigroom.pages.dev/">
-  <meta property="og:image" content="https://aigroom.pages.dev/og-image.svg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI-Groom | The Future of Pet Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#f76a80",
+                    "outline": "#767b84",
+                    "primary-fixed-dim": "#ce9fff",
+                    "on-secondary-fixed": "#004f3b",
+                    "on-surface-variant": "#5a5f68",
+                    "inverse-on-surface": "#9b9da2",
+                    "on-primary-container": "#59009d",
+                    "error": "#ac3149",
+                    "surface-container-low": "#f1f3fa",
+                    "error-dim": "#770326",
+                    "tertiary-dim": "#6a4187",
+                    "primary": "#8523dd",
+                    "on-tertiary-container": "#50286c",
+                    "on-secondary-container": "#00634b",
+                    "secondary-container": "#98ffd9",
+                    "on-tertiary-fixed": "#390f55",
+                    "primary-container": "#d8b1ff",
+                    "tertiary": "#774d94",
+                    "on-tertiary-fixed-variant": "#593176",
+                    "tertiary-fixed-dim": "#cd9eec",
+                    "on-secondary-fixed-variant": "#006e54",
+                    "on-primary-fixed-variant": "#6500b2",
+                    "secondary": "#006c53",
+                    "surface-tint": "#8523dd",
+                    "tertiary-container": "#dcacfb",
+                    "background": "#f8f9ff",
+                    "tertiary-fixed": "#dcacfb",
+                    "surface-bright": "#f8f9ff",
+                    "secondary-dim": "#005f48",
+                    "surface": "#f8f9ff",
+                    "surface-dim": "#d4dae6",
+                    "secondary-fixed": "#98ffd9",
+                    "inverse-surface": "#0b0e12",
+                    "inverse-primary": "#b56eff",
+                    "on-background": "#2d333b",
+                    "surface-variant": "#dee3ed",
+                    "on-tertiary": "#fff6fd",
+                    "primary-dim": "#7803d0",
+                    "on-primary": "#fff6ff",
+                    "outline-variant": "#adb2bc",
+                    "on-surface": "#2d333b",
+                    "primary-fixed": "#d8b1ff",
+                    "on-error-container": "#68001f",
+                    "surface-container-high": "#e4e8f2",
+                    "on-error": "#fff7f7",
+                    "secondary-fixed-dim": "#89f0cb",
+                    "surface-container": "#ebeef6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#e5fff2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Lexend"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8f9ff; }
+        .headline-font { font-family: 'Lexend', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .scanner-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #8523dd, transparent);
+            box-shadow: 0 0 15px #8523dd;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            animation: scan 4s linear infinite;
+        }
+        @keyframes scan {
+            0% { top: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+    </style>
+
+<link rel="stylesheet" href="/styles.css">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="home">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/">
-        <span class="brand-mark">AI</span>
-        <span class="brand-copy">
-          <span>AIgroom</span>
-          <span class="brand-kicker">AI Pet Grooming</span>
-        </span>
-      </a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="button-ghost" href="/before-after/">Before & After</a>
-        <a class="button" href="/demo/">Book a Demo</a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="shell hero-grid">
-        <div class="hero-copy" data-reveal>
-          <span class="eyebrow">AI-native salon operating system</span>
-          <h1 class="display">Never miss a booking again.</h1>
-          <p class="lead">AIgroom gives grooming salons a 24/7 AI receptionist, instant missed-call recovery, proactive rebooking, review automation, and one clear dashboard for front-desk chaos that used to live in three inboxes and a ringing phone.</p>
-          <div class="hero-actions">
-            <a class="button" href="/demo/">See the software demo</a>
-            <a class="button-ghost" href="/features/">Explore features</a>
-          </div>
-          <div class="hero-metrics">
-            <div class="metric-box">
-              <strong>32%</strong>
-              <span>Average lift in recovered bookings after launch</span>
-            </div>
-            <div class="metric-box">
-              <strong>4 hrs</strong>
-              <span>Typical weekly admin time returned to the team</span>
-            </div>
-            <div class="metric-box">
-              <strong>24/7</strong>
-              <span>Reply coverage for calls, texts, and rebooking prompts</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-card" data-reveal>
-          <div class="dashboard-window">
-            <div class="window-bar"><span></span><span></span><span></span></div>
-            <div class="dashboard-body">
-              <div class="dashboard-top">
-                <div class="dashboard-stat"><strong>18</strong><span>missed calls rescued today</span></div>
-                <div class="dashboard-stat"><strong>$2,480</strong><span>revenue recovered this week</span></div>
-                <div class="dashboard-stat"><strong>61%</strong><span>rebooking flow completion</span></div>
-              </div>
-              <div class="dashboard-columns">
-                <div class="panel-list">
-                  <article>
-                    <span class="mini-kicker">AI receptionist</span>
-                    <h3>“Thanks for calling Velvet Tail. We can fit Luna on Thursday at 2:30.”</h3>
-                    <p>The assistant books, confirms breed details, and sends prep instructions instantly.</p>
-                  </article>
-                  <article>
-                    <span class="mini-kicker">Review engine</span>
-                    <h3>Happy clients get prompted while the result still feels fresh.</h3>
-                    <p>Five-star review requests are triggered after a successful groom and synced back to the dashboard.</p>
-                  </article>
+<body class="text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400 headline-font">AI-Groom</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1 font-['Lexend'] font-medium text-sm tracking-tight" href="/">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/before-after/">Gallery</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/services/">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/team/">About</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform active:scale-95">Book Now</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 z-10">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-bold text-xs uppercase tracking-widest mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                    Next-Gen Pet Care
                 </div>
-                <div class="chat-log">
-                  <article data-tone="forest">
-                    <strong>Missed call rescue</strong>
-                    <p>“Hi Maya, you just tried to reach Posh Paws. Want to grab the 5:00 slot for Coco?”</p>
-                  </article>
-                  <article>
-                    <strong>Rebooking prompt</strong>
-                    <p>“Benji is due in 5 weeks based on his last full groom. Hold the same stylist?”</p>
-                  </article>
-                  <article>
-                    <strong>Front-desk insight</strong>
-                    <p>Fridays are overbooked. Shift small-breed baths to Wednesdays to unlock two premium slots.</p>
-                  </article>
-                </div>
-              </div>
+<h1 class="headline-font text-5xl lg:text-7xl font-extrabold text-on-surface leading-[1.1] mb-8 tracking-tight">
+                    The Future of <span class="text-primary italic">Grooming</span> is Here
+                </h1>
+<p class="text-lg text-on-surface-variant max-w-xl mb-10 leading-relaxed font-body">
+                    We've combined veterinary science with advanced artificial intelligence to give your pet the most precise, comfortable, and personalized grooming experience ever created.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-full text-lg font-extrabold shadow-[0_20px_40px_rgba(133,35,221,0.2)] hover:shadow-[0_25px_50px_rgba(133,35,221,0.3)] transition-all flex items-center gap-3">
+                        Scan Your Pet
+                        <span class="material-symbols-outlined">qr_code_scanner</span>
+</button>
+<button class="bg-surface-container-highest text-primary px-10 py-5 rounded-full text-lg font-bold hover:bg-surface-container-high transition-colors">
+                        View Results
+                    </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="relative rounded-xl overflow-hidden aspect-square shadow-2xl">
+<img alt="Cute dog in studio" class="w-full h-full object-cover" data-alt="Close-up portrait of a fluffy white Samoyed dog in a minimalist neon-lit studio environment with purple and cyan ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_W_uKsLwszX1vxnjG9G4hDaDdcIuY1y7vvEyQ6PiIl3RT7xeH-Sfpl1i4dx2oqtSI3nN2BJNgdCywfelaSBZtBJb2pg3gUPVl1WJIv6sba8Gr6As7_DcCOkrtJrUyJAYr9xlleKxxLBdhdANid4olrFLIFJK2ISgYuuGU1mDCRAqrvy21rf2PWKkrmvQLTHpFZ_O-xQQN831JNEi2CP7jV_jFoXV-JLHJlLCRCe2fPRY1hDMxzxurwljAfeEox1nRmAOzptc08Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+<div class="scanner-line"></div>
+<!-- AI Data Points Overlay -->
+<div class="absolute top-10 left-10 glass-card p-4 rounded-xl border border-white/20">
+<div class="text-[10px] uppercase font-bold text-primary mb-1">Coat Density</div>
+<div class="text-xl font-black headline-font">94.2%</div>
+</div>
+<div class="absolute bottom-10 right-10 glass-card p-4 rounded-xl border border-white/20">
+<div class="text-[10px] uppercase font-bold text-secondary mb-1">Hydration Level</div>
+<div class="text-xl font-black headline-font text-secondary">Optimal</div>
+</div>
+</div>
+<!-- Floating Decorative Element -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-container rounded-full blur-3xl opacity-30"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-container rounded-full blur-3xl opacity-30"></div>
+</div>
+</div>
+</section>
+<!-- How It Works - Bento Grid -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="headline-font text-4xl font-extrabold mb-4">How it Works</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Step 1 -->
+<div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl flex flex-col justify-between group overflow-hidden relative">
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center mb-8 text-primary">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">android_fingerprint</span>
+</div>
+<h3 class="headline-font text-3xl font-bold mb-4">AI Analysis</h3>
+<p class="text-on-surface-variant text-lg max-w-md">
+                            Our proprietary vision model scans your pet's coat texture, skin health, and skeletal structure to determine the perfect grooming parameters.
+                        </p>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Dog analysis" class="w-full h-full object-cover" data-alt="Digital wireframe overlay on a golden retriever's head showing point cloud mapping in a high-tech laboratory setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIEZrUX9sVwf7T37fzFgM2KOT0CJ3TQ09TBIUdsWeMUVSw2HqqXfUnYqhVumyIU_U_VGfIa-FzoP7F2eZvgHgzWoLDVZwhdT7Hs77WEHn7K8huZUeHeEm1m7YKEU0JTb8wy7v6aAHpldGoj7pPsE1YHwESQ8MyaUcd6Ka5f53odj0puHkpUFPB70WNS9TZ5hgItFbslfpMo7VZc_b3-PpeWT168vpSGwbxTozFnlqhB0XT1nwfwPQVE-pcWbtQPqWAn8mXxw-SwQ"/>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="md:col-span-5 bg-primary p-10 rounded-xl text-on-primary flex flex-col justify-center relative overflow-hidden">
+<div class="relative z-10">
+<div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-4xl">content_cut</span>
+</div>
+<h3 class="headline-font text-3xl font-bold mb-4">Personalized Style</h3>
+<p class="text-primary-container text-lg">
+                            Choose from AI-suggested styles that match your dog's breed standards and lifestyle needs.
+                        </p>
+</div>
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-primary-container rounded-full blur-3xl opacity-20"></div>
+</div>
+<!-- Step 3 -->
+<div class="md:col-span-12 bg-surface-container-lowest p-10 rounded-xl flex flex-col md:flex-row items-center gap-12 group">
+<div class="flex-1">
+<div class="w-16 h-16 rounded-full bg-secondary-container/30 flex items-center justify-center mb-8 text-secondary">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="headline-font text-3xl font-bold mb-4">Professional Touch</h3>
+<p class="text-on-surface-variant text-lg">
+                            Our master groomers interpret the AI's data, adding the artistic finish and emotional care that only a human can provide. Every session ends with a health report and a professional photoshoot.
+                        </p>
+</div>
+<div class="flex-1 h-64 w-full rounded-lg overflow-hidden">
+<img alt="Professional grooming" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Professional pet stylist delicately brushing a small dog in a bright white modern studio with plants in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYIREM86D3phqYSeYjxViSYZ60eiT2evqTzeWBImD1qGssaR2czI8SYmJ39JO9SjYDMwZuSIOwYQHrAaLWUVv5oy4UVS2TicIaK78FdYL37EK6BRJBI0NrqIGtUNjXsD8VcBkphexbw-78QI3j6IuJyoiqbuhpn1moReLMi0OUq_7HSy2RyKxdhWzXkHvjxGG67_yqfwhqAlG3W8pFYOARdFeVpMrsGHhVxYCLrsjdiCTc47rK-3Hy0v5ZrpmeppP4QaniMNAtwA"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet the Tech -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="shrink-0 w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="headline-font text-xl font-bold mb-2">AI-Driven Scissors</h4>
+<p class="text-on-surface-variant leading-relaxed">Motion-stabilized tools that compensate for pet movement, ensuring a perfect cut every single time without risk of nicks.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 w-14 h-14 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">opacity</span>
+</div>
+<div>
+<h4 class="headline-font text-xl font-bold mb-2">Ozone Infused Baths</h4>
+<p class="text-on-surface-variant leading-relaxed">Medical-grade ozone therapy that kills bacteria, viruses, and fungi while deep-cleaning the coat without harsh chemicals.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 w-14 h-14 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl">thermometer</span>
+</div>
+<div>
+<h4 class="headline-font text-xl font-bold mb-2">Thermal Comfort Monitoring</h4>
+<p class="text-on-surface-variant leading-relaxed">Continuous body temperature and heart rate monitoring ensures your pet stays relaxed and happy throughout the session.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 rounded-xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<img alt="Grooming Tech" class="relative rounded-xl shadow-xl w-full" data-alt="Futuristic stainless steel pet bath station with digital displays and soft glowing purple ambient lights in a high-end salon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj-ob3hs0t7KGe5RqmLt0CJiWy1ZXoF-AmXbambkr0W3RpC_ef2S48xZt7j0J_sjz1L9NiyLCx3yOZ1iX3LeyUesVQWzCEsCBk3_c0Of5jhuaCZn5Hj2oW4f3c2-tRnSbcN2PXdAr5b_H5Lo9sjqsFYHRzcq97HmwVBHkX1a2sMpW9OXS3XOHzu8Pm7Qvwkwd_Z-bSHks370rg2FWfqXJ4VuJmrZbNsl48ra2BkypN_fh2JGh1jpPdKmnBUiPO1_BXMwpATPMKPA"/>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-xl border border-white/20 shadow-xl max-w-xs">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-bold text-sm">Ozone Tech Certified</span>
+</div>
+<p class="text-xs text-on-surface-variant">99.9% effective against allergens and skin irritants.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Widget -->
+<section class="py-24 px-8 bg-surface-container">
+<div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/3 bg-primary p-12 text-on-primary flex flex-col justify-between">
+<div>
+<h2 class="headline-font text-3xl font-extrabold mb-6 leading-tight">Ready for a Transformation?</h2>
+<p class="opacity-80 text-sm leading-relaxed mb-8">Select your preferred time and groomer. Our AI will handle the rest.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a professional pet groomer smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt28hVgR8ft0nrD8-eGaHK3Hnptbue_kiwD7IdrIom6KpLrnEWzjb20phPvTKNxmxazPuFWMm7hQnE4zMIR9nL-gcvLFKJQBfKs676VY6jCaTHWECn_Xo4cH2xmESYb04nIyZiRoW_AdP8bQL3LN5hmV_ITPS1At6CUcmi2C7GjfY2QyNQQzQfsdLCmKzFY_k-hcSCKycrDZELgb5F3bJUAJxFEgC3nYldB4VBtuCg96iFIE-4qwHrdwI6QEfSjXfCOn9bgnfskw"/>
+<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a female pet groomer with colorful hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL3E02gxicEDE05MmGiU0SxEdvi3apxbnaoUkCd76JV-pmjiiRzFIU-ic8GoS8crGyT0JcCb68TVUm2-mWT3FMR0MW6Qe5UuxszsijwPcrwaSSW6egYQSPzqk7l9d5rBFhitg_XyyxDKVMT-_IDcyZOQ1CFhwMwHgE7HWQQ_nw0yZls95TvykIeT3luQIDvi1eSXeSuc9gpe30C-a0dc4a4KhKgCzOmTIyPb8d47FHV1VzDDYy9EY4cE3yZPXUMYje3graK5z06g"/>
+<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a male groomer in professional uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQntD3d_ssjlwnl87XHx1cNxnedAWYQ4ld9WZ0WOJClxxylTD2SE1pNDBtGcb_8wRecX40Ynkw3BdGtHpaO3RbFVTY1y_yqeNrMxioWBjCUuxMaAC_R5N-mCn3-2KkqmKkUgeNkAOFN3KCvMD7nD9iin3BUgalhIpBn4zEAlQHwoTNMqjen8EpaGoO-WakdmJig6TvUEM9CfSLhD84n3YbMZ1Cr8cZRW1IUFeYJgXdxu019Q0vnGCEcSukv7dc_9IP0tRnR4l7zA"/>
+</div>
+<span class="text-xs font-bold">12+ Master Groomers</span>
+</div>
+</div>
+<div class="md:w-2/3 p-12">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant headline-font">Pet Name</label>
+<input class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="e.g. Luna" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant headline-font">Breed</label>
+<input class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="e.g. Poodle" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant headline-font">Service Type</label>
+<div class="grid grid-cols-2 gap-3">
+<button class="px-4 py-3 rounded-lg bg-primary-container text-on-primary-container font-bold text-sm border-2 border-primary" type="button">AI Signature Scan</button>
+<button class="px-4 py-3 rounded-lg bg-surface-container-high text-on-surface-variant font-bold text-sm border-2 border-transparent" type="button">Luxury Spa</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface-variant headline-font">Date &amp; Time</label>
+<div class="flex gap-3">
+<input class="flex-1 px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest" type="date"/>
+<select class="px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest">
+<option>09:00 AM</option>
+<option>11:30 AM</option>
+<option>02:00 PM</option>
+<option>04:30 PM</option>
+</select>
+</div>
+</div>
+<button class="w-full py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-black headline-font text-lg shadow-lg hover:shadow-xl transition-shadow mt-4">Confirm Appointment</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8 tonal-shift bg-slate-100">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-['Lexend'] font-bold text-slate-900 dark:text-white text-xl mb-2">AI-Groom</div>
+<p class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">Revolutionizing pet care through silicon and soul.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/privacy/">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/privacy/">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/contact/">Contact</a>
+</div>
+<div class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm">
+                © 2024 AI-Groom. All rights reserved. Pawsitive AI Badge.
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="proof-bar">
-      <div class="shell proof-list" data-reveal>
-        <span>GroomTech Partner Network</span>
-        <span>SalonFlow Integrators</span>
-        <span>PetPro Booking Stack</span>
-        <span>Canine Care Guild</span>
-        <span>Multi-Location Salon Operators</span>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell section-heading" data-reveal>
-        <span class="eyebrow">Where salons lose revenue</span>
-        <h2>Phone chaos, late-night messages, no-shows, and forgotten rebooking all compound fast.</h2>
-        <p>Most grooming salons do not have a marketing problem. They have an attention problem. Bookings leak between missed calls, overworked front desks, manual reminder chains, and clients who intended to rebook but never got nudged at the right time.</p>
-      </div>
-      <div class="shell two-up">
-        <article class="section-panel" data-reveal>
-          <h3>The old pattern</h3>
-          <ul class="bullet-list">
-            <li>Every missed call depends on a human callback that may never happen.</li>
-            <li>Receptionists repeat the same intake questions for size, coat type, and service package.</li>
-            <li>Review requests are manual, inconsistent, or forgotten entirely.</li>
-            <li>Regular clients disappear quietly because no one triggered rebooking at the right time.</li>
-          </ul>
-        </article>
-        <article class="section-panel" data-reveal>
-          <h3>The AIgroom pattern</h3>
-          <ul class="check-list">
-            <li>AI handles first response instantly, even after hours and during busy grooming windows.</li>
-            <li>Breed, service history, and preferences are captured once and reused everywhere.</li>
-            <li>Review prompts, reminder sequences, and rebooking nudges run as workflows, not memory tests.</li>
-            <li>Owners see exactly where revenue is leaking and which channel is actually converting.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell section-heading" data-reveal>
-        <span class="eyebrow">Core modules</span>
-        <h2>The front desk becomes software, not a bottleneck.</h2>
-      </div>
-      <div class="shell feature-grid">
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Missed-call recovery</span>
-          <h3>Instant callback logic</h3>
-          <p>Every unanswered call triggers a branded text flow, qualification prompts, and slot suggestions while intent is still hot.</p>
-        </article>
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Smart scheduling</span>
-          <h3>Better slot economics</h3>
-          <p>AIgroom recommends service combinations and timing windows that reduce friction for high-value groomers and peak hours.</p>
-        </article>
-        <article class="grid-card" data-reveal>
-          <span class="kicker">Review flywheel</span>
-          <h3>More public trust</h3>
-          <p>Clients with strong outcomes are invited to review at the best moment, while lower-satisfaction cases route into recovery flows first.</p>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell section-heading" data-reveal>
-        <span class="eyebrow">How it works</span>
-        <h2>One clean operating loop from call to rebook.</h2>
-      </div>
-      <div class="shell timeline">
-        <article data-reveal>
-          <span class="timeline-step">1</span>
-          <div>
-            <h3>Connect your intake</h3>
-            <p>We map your booking stack, service menu, breed-specific notes, and front-desk tone so the assistant sounds like your salon, not a bot.</p>
-          </div>
-        </article>
-        <article data-reveal>
-          <span class="timeline-step">2</span>
-          <div>
-            <h3>Recover demand in real time</h3>
-            <p>Calls, form leads, and follow-up prompts start moving through live workflows for booking, reminders, and no-show prevention.</p>
-          </div>
-        </article>
-        <article data-reveal>
-          <span class="timeline-step">3</span>
-          <div>
-            <h3>Close the loop automatically</h3>
-            <p>After each groom, the system launches review requests, retention prompts, and rebooking nudges based on service type and cadence.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell stat-strip" data-reveal>
-        <div class="strip-grid">
-          <article><strong>112</strong><span>salon conversations automatically handled in the first 7 days</span></article>
-          <article><strong>87%</strong><span>of routine questions answered without manual staff intervention</span></article>
-          <article><strong>5 min</strong><span>typical technical integration time for the first booking workflow</span></article>
-          <article><strong>1 dashboard</strong><span>for calls, texts, review prompts, rebooking, and operator oversight</span></article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell section-heading" data-reveal>
-        <span class="eyebrow">Founder feedback</span>
-        <h2>The pattern we hear is not “we need more leads.” It is “we need fewer leaks.”</h2>
-      </div>
-      <div class="shell quote-grid">
-        <article class="quote-card" data-reveal>
-          <span class="kicker">Single location salon</span>
-          <h3>“Saturday stopped feeling like a panic attack.”</h3>
-          <p>AIgroom now handles the overflow texts and rebooking prompts while our front desk focuses on walk-ins and same-day issues.</p>
-        </article>
-        <article class="quote-card" data-reveal>
-          <span class="kicker">Boutique grooming studio</span>
-          <h3>“The assistant sounds polished, not robotic.”</h3>
-          <p>It preserves our tone and remembers coat notes, so returning clients feel recognized immediately.</p>
-        </article>
-        <article class="quote-card" data-reveal>
-          <span class="kicker">Regional operator</span>
-          <h3>“We finally see which location is dropping demand.”</h3>
-          <p>Missed-call recovery and review prompts are visible by salon, so ops decisions are no longer gut feel.</p>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell cta-band" data-reveal>
-        <span class="eyebrow">Next step</span>
-        <h2>See AIgroom on your actual salon flow, not a generic SaaS demo.</h2>
-        <p>We use your service menu, your booking habits, and your missed-call reality. The first session is built to show where revenue leaks today and what the automated loop would recover.</p>
-        <div class="hero-actions">
-          <a class="button" href="/demo/">Reserve a private demo</a>
-          <a class="button-ghost" href="/contact/">Talk to the team</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div>
-          <h3>AIgroom</h3>
-          <p>AI-native software for grooming salons that want fewer missed calls, stronger rebooking, cleaner reviews, and a calmer front desk.</p>
-        </div>
-        <div>
-          <h3>Pages</h3>
-          <div class="footer-links">
-            <a href="/services/">Services</a>
-            <a href="/features/">Features & ROI</a>
-            <a href="/solutions/">B2B Solutions</a>
-            <a href="/before-after/">Before & After</a>
-          </div>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <div class="footer-links">
-            <a href="/demo/">Software Demo</a>
-            <a href="/contact/">Contact us</a>
-            <a href="/team/">Team</a>
-            <a href="/privacy/">Privacy</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/app.js" type="module"></script>
-</body>
-</html>
+</div>
+</footer>
+<script>
+  document.querySelectorAll("button").forEach((button) => {
+    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
+    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
+    else if (["contact", "sales contact"].includes(label)) go("/contact/");
+    else if (["view more transformations"].includes(label)) go("/before-after/");
+  });
+</script>
+</body></html>
