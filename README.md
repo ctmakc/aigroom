@@ -1,6 +1,6 @@
-# AIgroom
+# AI-Groom
 
-Premium multipage marketing site for `AIgroom`, an AI operating system for grooming salons.
+Premium multipage marketing site for `AI-Groom`, an AI operating system for grooming salons.
 
 ## Stack
 

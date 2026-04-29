@@ -11,12 +11,9 @@ const redirectSnippet = apexHost === canonicalHost
   : `    <script>\n      if (window.location.hostname === "${apexHost}") {\n        window.location.replace("https://${canonicalHost}" + window.location.pathname + window.location.search + window.location.hash);\n      }\n    </script>\n`;
 const htmlPages = [
   "",
-  "services",
-  "features",
   "solutions",
   "demo",
   "contact",
-  "team",
   "before-after",
   "privacy",
   "thank-you"
@@ -37,7 +34,7 @@ fs.writeFileSync(path.join(dist, "robots.txt"), robots);
 const urls = htmlPages
   .map((page) => {
     const suffix = page ? `/${page}/` : "/";
-    const priority = page === "" ? "1.0" : page === "demo" || page === "features" || page === "contact" ? "0.9" : "0.7";
+    const priority = page === "" ? "1.0" : page === "demo" || page === "contact" ? "0.9" : "0.7";
     return `  <url>\n    <loc>${siteUrl}${suffix}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
   })
   .join("\n");
@@ -47,7 +44,7 @@ const sitemap =
   `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
 
-console.log(`Built AIgroom into ${dist}`);
+console.log(`Built AI-Groom into ${dist}`);
 
 function copyHtmlFile(from, to) {
   const src = path.join(root, from);

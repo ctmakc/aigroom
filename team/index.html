@@ -94,18 +94,19 @@
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container" data-page="team">
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
 <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
 <div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400">AI-Groom</div>
 <div class="hidden md:flex gap-8 items-center font-['Lexend'] font-medium text-sm tracking-tight">
 <a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Gallery</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/services/">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/solutions/">Platform</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/services/">Modules</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Proof</a>
 <a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1 hover:text-purple-500 transition-colors duration-300" href="/team/">About</a>
 </div>
-<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm Active:scale-95 transition-transform shadow-[0_10px_20px_rgba(133,35,221,0.2)]">Book Demo</button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm Active:scale-95 transition-transform shadow-[0_10px_20px_rgba(133,35,221,0.2)]" data-route="/demo/">Book Demo</button>
 </div>
 </nav>
 <main class="pt-24">
@@ -120,6 +121,20 @@
 <p class="text-lg text-on-surface-variant font-body leading-relaxed max-w-xl mb-10">
                         AI-Groom is built by operators, automation builders, and service-business thinkers focused on one thing: turning grooming salons into calmer, more profitable systems.
                     </p>
+<div class="grid sm:grid-cols-3 gap-4 mb-10 max-w-3xl">
+<div class="bg-white rounded-2xl p-4 border border-outline-variant/20 shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">Today</div>
+<div class="font-black text-xl">Offer defined</div>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-outline-variant/20 shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">Next</div>
+<div class="font-black text-xl">Pilot rollout</div>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-outline-variant/20 shadow-[0_10px_30px_rgba(0,0,0,0.04)]">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">Focus</div>
+<div class="font-black text-xl">Measurable operations</div>
+</div>
+</div>
 <div class="flex items-center gap-6">
 <div class="flex -space-x-4">
 <img class="w-12 h-12 rounded-full border-4 border-surface" data-alt="Close-up portrait of a professional female tech executive in a brightly lit modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5wghb1bknYFB73m4Sl-oKX4PKFa4zxFtRlrQccH3HwZHMMU8mA11jorS9wluGZWNYp4b1bfvC5vcYd7Pc-KgsP0zgf1wHXX1ulLU2bXeX8w4gX7IcZyGPSs_sa9pnBh9rWeXfvD0-RikZxjxenccq4-FddQowtFFKFIx4pjWv5uhK1BJ7GPxxzqR7C5pY1AATCwx94OWxfU3UyT4jXEXnE_mpn6n4_eoUvTx3cEm5PYy1BFZVbZrYoAVJKm3xPSGPCkhUVIBgJA"/>
@@ -146,12 +161,31 @@
 </div>
 </div>
 </section>
+<section class="py-10 px-6 max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-12 gap-6">
+<div class="lg:col-span-4 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/20">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">Why this team exists</div>
+<div class="font-black text-2xl mb-3">We are packaging rollout discipline, not just prompts.</div>
+<p class="text-on-surface-variant text-sm">Most salons do not need a giant AI roadmap. They need one trustworthy team that can pick the first workflow, ship it safely, and show whether it paid off.</p>
+</div>
+<div class="lg:col-span-4 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/20">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">What a client should expect</div>
+<div class="font-black text-2xl mb-3">Narrow pilot, explicit guardrails, owner visibility.</div>
+<p class="text-on-surface-variant text-sm">We do not sell “full transformation” first. We scope one module, choose the right AI delivery approach, and keep human checkpoints where reputation risk is real.</p>
+</div>
+<div class="lg:col-span-4 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/20">
+<div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">What a partner should see</div>
+<div class="font-black text-2xl mb-3">A vertical AI use case with a real deployment path.</div>
+<p class="text-on-surface-variant text-sm">The niche is specific, the workflow boundaries are clear, and the product is designed to turn leading-model capabilities into practical salon operations instead of vague AI promises.</p>
+</div>
+</div>
+</section>
 <!-- Team Section -->
 <section class="bg-surface-container-low py-24 px-6">
 <div class="max-w-7xl mx-auto">
 <div class="text-center mb-20">
 <h2 class="text-4xl font-headline font-black mb-4">Operators, builders, <span class="text-secondary">implementers</span></h2>
-<p class="text-on-surface-variant max-w-2xl mx-auto">This team designs the AI operating layer, implementation flows, and reporting stack that salon owners actually use after launch.</p>
+<p class="text-on-surface-variant max-w-2xl mx-auto">AI-Groom is presented as an operator-led implementation team. We focus on workflow design, rollout discipline, and owner-facing reporting rather than generic “AI agency” theatrics.</p>
 </div>
 <div class="grid md:grid-cols-3 gap-8">
 <!-- Team Member 1 -->
@@ -160,9 +194,9 @@
 <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional male groomer wearing a sleek white tech-branded lab coat with purple accents in a clean futuristic studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0alWGpJpEgITo3eUG_jBJAGFYLjxw5SwbhXw8-yL7xaTCAvI_QI_j2rUBAtA2lWOI2H4UWmDSaCcwez07XNnLdLxw1uu1-6H5q4HyMKPDveyRCHMy2pPuSTRgTPWymhaelPLHa3Y9BsvjRjuu1gMONI1jeabC3Y6zO-kim-CzPY0K3AJmj3EJVZ6wxCE8uZg8SfoEWee-BBZMIYvBPqg1jRYjiijlm7gEnYajZ0Ob6hxD7LCOQWjtIJCfNMPlWODQHjRTlZq45g"/>
 </div>
 <div class="p-8">
-<h3 class="text-xl font-headline font-bold mb-1">Dr. Marcus Chen</h3>
+<h3 class="text-xl font-headline font-bold mb-1">Implementation Lead</h3>
 <p class="text-primary font-label text-xs font-bold tracking-widest mb-4">IMPLEMENTATION LEAD</p>
-<p class="text-on-surface-variant text-sm">Marcus leads rollout design, maps salon workflows, and turns messy front-desk reality into clean automation sequences.</p>
+<p class="text-on-surface-variant text-sm">Owns rollout design, maps salon workflows, and turns messy front-desk reality into clear automation sequences and launch checklists.</p>
 </div>
 </div>
 <!-- Team Member 2 -->
@@ -171,9 +205,9 @@
 <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional female groomer wearing a futuristic dark grey apron with glowing mint LED stripes in a modern pet spa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_1bK3p3IekUpTj9nojuzGWp4qEDHEJFnNtQDO0rWvAgOW_dDi7JcYCcEWv9_yFt00KvjGxqwnfhvhL1GVt2PPQs2xHdw5MfqKHQ4okVQQ_Sxhpi4WkygABV96YLy5ySHq2XP-1IlU-_uOoYihn45cCc1OneM_xDU0fpY9HdqRataL96-n663rXz7wfdPQQ9eGhUNe8hXHYPFzSQfwp7-QMZ_RindndFnyxF0vSAvi1N6X0yq7An2TG622U7BE-s7Cu7MY_2D29Q"/>
 </div>
 <div class="p-8">
-<h3 class="text-xl font-headline font-bold mb-1">Elena Rodriguez</h3>
+<h3 class="text-xl font-headline font-bold mb-1">Customer Ops Strategist</h3>
 <p class="text-secondary font-label text-xs font-bold tracking-widest mb-4">CUSTOMER OPS STRATEGIST</p>
-<p class="text-on-surface-variant text-sm">Elena shapes review recovery, rebooking loops, and customer communication systems that protect both reputation and schedule utilization.</p>
+<p class="text-on-surface-variant text-sm">Shapes review recovery, rebooking loops, and customer communication systems that protect both reputation and schedule utilization.</p>
 </div>
 </div>
 <!-- Team Member 3 -->
@@ -182,9 +216,9 @@
 <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional male technician wearing a sleek silver tech-uniform standing next to a holographic display in a high-end grooming lab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcmsDFM5Cobq_JQ0Mj0yDOZTCxShAyw_4UPaHuM5KJZOt52AixMvYRHodnsqFVo84qgDsprdGNEgYZn7PQytSQLDcM9ph37F0rFXc2q1uUcl5FCL0nfjnD39ofMoExEOQ-Zlj87ZidPFXJOQu2afczzxzgX09I0ImJV4e1juxMdP34Xp33IyRGpcavJp8ysY9iAwdp-ZY8ztEEJh7-KEPbYG10kp-XrzYuV6wzQM_a4XrRQykNpkyiEDjpRaFjH51Pi01ztLxvDg"/>
 </div>
 <div class="p-8">
-<h3 class="text-xl font-headline font-bold mb-1">Soren Jensen</h3>
+<h3 class="text-xl font-headline font-bold mb-1">Systems Builder</h3>
 <p class="text-primary font-label text-xs font-bold tracking-widest mb-4">PRODUCT SYSTEMS BUILDER</p>
-<p class="text-on-surface-variant text-sm">Soren turns salon requirements into dashboards, integrations, and reporting layers that owners can act on without technical friction.</p>
+<p class="text-on-surface-variant text-sm">Turns salon requirements into dashboards, integrations, and reporting layers that owners can act on without technical friction.</p>
 </div>
 </div>
 </div>
@@ -256,8 +290,8 @@
 <h2 class="text-4xl font-headline font-black mb-6">Ready to deploy <span class="text-primary">AI-Groom</span>?</h2>
 <p class="text-lg text-on-surface-variant mb-10">Book a working session and we will show where AI can clean up intake, rebooking, and owner visibility first.</p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-<button class="bg-primary text-white px-10 py-4 rounded-full font-headline font-bold text-lg hover:bg-primary-dim transition-all shadow-[0_20px_40px_rgba(133,35,221,0.2)]">Book Your Demo</button>
-<button class="bg-white text-primary border border-primary/20 px-10 py-4 rounded-full font-headline font-bold text-lg hover:bg-surface-container-low transition-all">See the platform</button>
+<button class="bg-primary text-white px-10 py-4 rounded-full font-headline font-bold text-lg hover:bg-primary-dim transition-all shadow-[0_20px_40px_rgba(133,35,221,0.2)]" data-route="/demo/">Book Your Demo</button>
+<button class="bg-white text-primary border border-primary/20 px-10 py-4 rounded-full font-headline font-bold text-lg hover:bg-surface-container-low transition-all" data-route="/solutions/">See the platform</button>
 </div>
 </div>
 </section>
@@ -276,13 +310,5 @@
             </div>
 </div>
 </footer>
-<script>
-  document.querySelectorAll("button").forEach((button) => {
-    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
-    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
-    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
-    else if (["contact", "sales contact"].includes(label)) go("/contact/");
-    else if (["view more transformations"].includes(label)) go("/before-after/");
-  });
-</script>
+<script src="/app.js" type="module"></script>
 </body></html>

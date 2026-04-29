@@ -1,132 +1,255 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | AI Transformation Demo</title>
-  <meta name="description" content="Reserve a private AIgroom demo for your grooming salon and see your booking automation loop in action.">
+  <title>AI-Groom | Demo</title>
+  <meta
+    name="description"
+    content="Reserve your AI-Groom demo and tell us which salon workflow you want fixed first."
+  >
   <link rel="canonical" href="https://aigroom.pages.dev/demo/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "error-container": "#f76a80",
+            "outline": "#767b84",
+            "primary-fixed-dim": "#ce9fff",
+            "on-secondary-fixed": "#004f3b",
+            "on-surface-variant": "#5a5f68",
+            "inverse-on-surface": "#9b9da2",
+            "on-primary-container": "#59009d",
+            "error": "#ac3149",
+            "surface-container-low": "#f1f3fa",
+            "error-dim": "#770326",
+            "tertiary-dim": "#6a4187",
+            "primary": "#8523dd",
+            "on-tertiary-container": "#50286c",
+            "on-secondary-container": "#00634b",
+            "secondary-container": "#98ffd9",
+            "on-tertiary-fixed": "#390f55",
+            "primary-container": "#d8b1ff",
+            "tertiary": "#774d94",
+            "on-tertiary-fixed-variant": "#593176",
+            "tertiary-fixed-dim": "#cd9eec",
+            "on-secondary-fixed-variant": "#006e54",
+            "on-primary-fixed-variant": "#6500b2",
+            "secondary": "#006c53",
+            "surface-tint": "#8523dd",
+            "tertiary-container": "#dcacfb",
+            "background": "#f8f9ff",
+            "tertiary-fixed": "#dcacfb",
+            "surface-bright": "#f8f9ff",
+            "secondary-dim": "#005f48",
+            "surface": "#f8f9ff",
+            "surface-dim": "#d4dae6",
+            "secondary-fixed": "#98ffd9",
+            "inverse-surface": "#0b0e12",
+            "inverse-primary": "#b56eff",
+            "on-background": "#2d333b",
+            "surface-variant": "#dee3ed",
+            "on-tertiary": "#fff6fd",
+            "primary-dim": "#7803d0",
+            "on-primary": "#fff6ff",
+            "outline-variant": "#adb2bc",
+            "on-surface": "#2d333b",
+            "primary-fixed": "#d8b1ff",
+            "on-error-container": "#68001f",
+            "surface-container-high": "#e4e8f2",
+            "on-error": "#fff7f7",
+            "secondary-fixed-dim": "#89f0cb",
+            "surface-container": "#ebeef6",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#e5fff2"
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+            lg: "2rem",
+            xl: "3rem",
+            full: "9999px"
+          },
+          fontFamily: {
+            headline: ["Lexend"],
+            body: ["Plus Jakarta Sans"],
+            label: ["Plus Jakarta Sans"]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: "Plus Jakarta Sans", sans-serif; background-color: #f8f9ff; }
+    h1, h2, h3, .headline-font { font-family: "Lexend", sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.42);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="demo">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Transformation for Grooming Salons</span></span></a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Transformation Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions"><a class="button-ghost" href="/contact/">Questions?</a></div>
+<body class="bg-surface text-on-surface overflow-x-hidden" data-page="demo">
+  <nav class="fixed top-0 w-full z-50 bg-white/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+      <div class="text-2xl font-black tracking-tighter text-purple-600">AI-Groom</div>
+      <div class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium text-sm tracking-tight">
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/solutions/">Platform</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Proof</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/contact/">Contact</a>
+      </div>
+      <a class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform active:scale-95" href="/contact/">
+        Contact
+      </a>
     </div>
-  </header>
-  <main>
-    <section class="page-hero">
-      <div class="shell">
-        <div class="section-panel" data-reveal>
-          <span class="eyebrow">AI-Groom | Transformation Demo</span>
-          <h1>Reserve your private demo.</h1>
-          <p class="lead">We use your current booking flow, missed-call reality, and service mix to show exactly how AIgroom would operate inside your salon instead of forcing a generic product tour.</p>
+  </nav>
+
+  <main class="pt-28 pb-24">
+    <section class="px-6 py-16 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_30px_80px_rgba(133,35,221,0.08)] border border-outline-variant/20">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-[0.18em] uppercase mb-6">
+            <span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+            Demo Request
+          </span>
+          <h1 class="text-5xl md:text-6xl font-black tracking-tight leading-[0.95] mb-5">Show us the workflow you want fixed first.</h1>
+          <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+            The best demo starts with a real salon bottleneck: missed calls, weak follow-up, poor rebooking discipline, review recovery, or owner visibility.
+          </p>
+          <div class="space-y-4">
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary">phone_in_talk</span>
+              </div>
+              <div>
+                <div class="font-black text-xl mb-1">We start with revenue leaks</div>
+                <p class="text-on-surface-variant">The first release should solve the highest-intent broken path, not add generic AI clutter.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-secondary">hub</span>
+              </div>
+              <div>
+                <div class="font-black text-xl mb-1">We map the right AI stack for the job</div>
+                <p class="text-on-surface-variant">We use the strongest providers and workflow patterns for the use case, then shape them into something stable enough for real salon operations.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <div class="w-11 h-11 rounded-full bg-primary-container/50 flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary">visibility</span>
+              </div>
+              <div>
+                <div class="font-black text-xl mb-1">You leave with a rollout map</div>
+                <p class="text-on-surface-variant">Module priority, operator checkpoints, and the owner-facing proof layer the pilot should produce.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="bg-primary text-white rounded-xl p-6">
+            <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-primary-container mb-3">Session format</div>
+            <div class="text-3xl font-black mb-2">15 minutes</div>
+            <p class="text-sm text-primary-container">A tight working session, not a generic sales call.</p>
+          </div>
+          <div class="bg-surface-container-low rounded-xl p-6 border border-outline-variant/20">
+            <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Best for</div>
+            <div class="text-3xl font-black mb-2 text-secondary">Owner-led teams</div>
+            <p class="text-sm text-on-surface-variant">Single-location salons, multi-location operators, and practical implementation partners.</p>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section>
-      <div class="shell demo-layout">
-        <article class="demo-card" data-reveal>
-          <span class="eyebrow">What happens next</span>
-          <ul class="step-list">
-            <li>15-minute discovery call to understand your current front-desk load.</li>
-            <li>Custom walkthrough of missed-call rescue, reviews, and rebooking flows.</li>
-            <li>Clear implementation map with operator visibility and expected ROI.</li>
-          </ul>
-          <p class="helper" style="margin-top:18px;">Typical response time: within 4 business hours.</p>
-        </article>
-        <article class="demo-card" data-reveal>
-          <div class="step-indicator" data-step-bar><span class="is-current"></span><span></span><span></span></div>
-          <form class="demo-form" data-demo-form data-lead-form data-success-href="/thank-you/">
-            <div class="demo-step is-visible" data-step>
-              <label>Owner name
-                <input type="text" name="name" required placeholder="Elena Vance">
-              </label>
-              <label>Salon name
-                <input type="text" name="salon_name" required placeholder="Velvet Paw Studio">
-              </label>
-              <label>Number of groomers
-                <select name="team_size" required>
-                  <option value="">Select</option>
-                  <option>1-2</option>
-                  <option>3-5</option>
-                  <option>6-10</option>
-                  <option>10+</option>
-                </select>
-              </label>
+      <div class="lg:col-span-7 bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_30px_80px_rgba(133,35,221,0.08)] border border-outline-variant/20">
+        <form class="space-y-6" data-lead-form data-success-href="/thank-you/">
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-name">Name</label>
+              <input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="demo-name" name="name" placeholder="Salon owner or operator" required type="text">
             </div>
-            <div class="demo-step" data-step>
-              <label>Current booking system
-                <input type="text" name="booking_system" required placeholder="GlossGenius, Gingr, Square, manual mix">
-              </label>
-              <label>Main friction today
-                <select name="interest" required>
-                  <option value="">Select</option>
-                  <option>Missed calls</option>
-                  <option>No-shows and reminders</option>
-                  <option>Weak rebooking</option>
-                  <option>Review generation</option>
-                  <option>Multi-location visibility</option>
-                </select>
-              </label>
-              <label>Anything important we should know?
-                <textarea name="message" rows="4" placeholder="Location count, service mix, premium positioning, front-desk structure"></textarea>
-              </label>
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-email">Email</label>
+              <input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="demo-email" name="email" placeholder="owner@salon.com" required type="email">
             </div>
-            <div class="demo-step" data-step>
-              <label>Business email
-                <input type="email" name="email" required placeholder="owner@salon.com">
-              </label>
-              <label>Preferred demo window
-                <select name="timeWindow" required>
-                  <option value="">Select</option>
-                  <option>Weekday mornings</option>
-                  <option>Weekday afternoons</option>
-                  <option>Evenings</option>
-                  <option>Flexible</option>
-                </select>
-              </label>
-              <label>Monthly inbound calls
-                <input type="number" name="monthly_calls" min="20" max="5000" required placeholder="280">
-              </label>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-salon">Salon Name</label>
+              <input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="demo-salon" name="salon_name" placeholder="North Shore Grooming" required type="text">
             </div>
-            <div class="demo-nav">
-              <button class="button-ghost" type="button" data-prev-step hidden>Back</button>
-              <button class="button-ghost" type="button" data-next-step>Next</button>
-              <button class="button" type="submit" data-submit-step hidden>Reserve my demo</button>
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-site">Website</label>
+              <input class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="demo-site" name="website" placeholder="northshoregrooming.com" type="url">
             </div>
-            <input type="hidden" name="form_source" value="Software Demo">
-            <div class="helper" data-form-status>We only use this info to tailor the session.</div>
-          </form>
-        </article>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-team">Team Size</label>
+              <select class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all appearance-none" id="demo-team" name="team_size" required>
+                <option value="">Select team size</option>
+                <option>1-5 specialists</option>
+                <option>6-15 specialists</option>
+                <option>15+ across one or many locations</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-priority">First Priority</label>
+              <select class="w-full px-5 py-4 rounded-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all appearance-none" id="demo-priority" name="priority_focus" required>
+                <option value="">Choose a first use case</option>
+                <option>Missed-call rescue</option>
+                <option>Lead intake and qualification</option>
+                <option>Rebooking and reminders</option>
+                <option>Review capture and recovery</option>
+                <option>Owner reporting dashboard</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold text-on-surface-variant mb-2" for="demo-message">What is breaking today?</label>
+            <textarea class="w-full px-6 py-5 rounded-3xl bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" id="demo-message" name="message" placeholder="Describe the current front-desk pain, customer follow-up gaps, and what a good first outcome would look like." required rows="6"></textarea>
+          </div>
+
+          <input type="hidden" name="form_source" value="Reserve your private demo">
+          <button class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-5 rounded-full font-black text-lg shadow-lg shadow-primary/30 hover:scale-[1.01] active:scale-95 transition-all" type="submit">
+            Reserve your private demo
+          </button>
+          <p class="text-center text-xs text-on-surface-variant">
+            Need a direct path instead? <a class="underline text-primary font-semibold" href="mailto:ctmakc@gmail.com">Email ctmakc@gmail.com</a>.
+          </p>
+          <p class="text-center text-xs text-on-surface-variant" data-form-status>
+            We will send your request to the AI-Groom team immediately.
+          </p>
+        </form>
       </div>
     </section>
   </main>
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div><h3>AIgroom</h3><p>Demo requests are tailored to your salon workflow, not a canned pitch.</p></div>
-        <div><h3>Explore</h3><div class="footer-links"><a href="/features/">Features & ROI</a><a href="/solutions/">B2B Solutions</a></div></div>
-        <div><h3>Need context?</h3><div class="footer-links"><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></div></div>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant/20">
+    <div class="max-w-7xl mx-auto px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-on-surface-variant">
+      <div>
+        <div class="text-lg font-black text-on-surface mb-1">AI-Groom</div>
+        <div>Reserve the rollout demo, then map the first module.</div>
+      </div>
+      <div class="flex gap-6">
+        <a href="/">Home</a>
+        <a href="/solutions/">Platform</a>
+        <a href="/before-after/">Proof</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
       </div>
     </div>
   </footer>
+
   <script src="/app.js" type="module"></script>
 </body>
 </html>

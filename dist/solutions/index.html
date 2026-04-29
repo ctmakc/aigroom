@@ -1,350 +1,273 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AI-Groom | The Operating System for Modern Grooming Salons</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "error-container": "#f76a80",
-                    "outline": "#767b84",
-                    "primary-fixed-dim": "#ce9fff",
-                    "on-secondary-fixed": "#004f3b",
-                    "on-surface-variant": "#5a5f68",
-                    "inverse-on-surface": "#9b9da2",
-                    "on-primary-container": "#59009d",
-                    "error": "#ac3149",
-                    "surface-container-low": "#f1f3fa",
-                    "error-dim": "#770326",
-                    "tertiary-dim": "#6a4187",
-                    "primary": "#8523dd",
-                    "on-tertiary-container": "#50286c",
-                    "on-secondary-container": "#00634b",
-                    "secondary-container": "#98ffd9",
-                    "on-tertiary-fixed": "#390f55",
-                    "primary-container": "#d8b1ff",
-                    "tertiary": "#774d94",
-                    "on-tertiary-fixed-variant": "#593176",
-                    "tertiary-fixed-dim": "#cd9eec",
-                    "on-secondary-fixed-variant": "#006e54",
-                    "on-primary-fixed-variant": "#6500b2",
-                    "secondary": "#006c53",
-                    "surface-tint": "#8523dd",
-                    "tertiary-container": "#dcacfb",
-                    "background": "#f8f9ff",
-                    "tertiary-fixed": "#dcacfb",
-                    "surface-bright": "#f8f9ff",
-                    "secondary-dim": "#005f48",
-                    "surface": "#f8f9ff",
-                    "surface-dim": "#d4dae6",
-                    "secondary-fixed": "#98ffd9",
-                    "inverse-surface": "#0b0e12",
-                    "inverse-primary": "#b56eff",
-                    "on-background": "#2d333b",
-                    "surface-variant": "#dee3ed",
-                    "on-tertiary": "#fff6fd",
-                    "primary-dim": "#7803d0",
-                    "on-primary": "#fff6ff",
-                    "outline-variant": "#adb2bc",
-                    "on-surface": "#2d333b",
-                    "primary-fixed": "#d8b1ff",
-                    "on-error-container": "#68001f",
-                    "surface-container-high": "#e4e8f2",
-                    "on-error": "#fff7f7",
-                    "secondary-fixed-dim": "#89f0cb",
-                    "surface-container": "#ebeef6",
-                    "surface-container-lowest": "#ffffff",
-                    "on-secondary": "#e5fff2"
-            },
-            "borderRadius": {
-                    "DEFAULT": "1rem",
-                    "lg": "2rem",
-                    "xl": "3rem",
-                    "full": "9999px"
-            },
-            "fontFamily": {
-                    "headline": ["Lexend"],
-                    "body": ["Plus Jakarta Sans"],
-                    "label": ["Plus Jakarta Sans"]
-            }
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Groom | Platform</title>
+  <meta
+    name="description"
+    content="See how the AI-Groom platform captures inbound demand, routes AI-powered workflows, and gives salon owners operational visibility."
+  >
+  <link rel="canonical" href="https://aigroom.pages.dev/solutions/">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "error-container": "#f76a80",
+            "outline": "#767b84",
+            "primary-fixed-dim": "#ce9fff",
+            "on-secondary-fixed": "#004f3b",
+            "on-surface-variant": "#5a5f68",
+            "inverse-on-surface": "#9b9da2",
+            "on-primary-container": "#59009d",
+            "error": "#ac3149",
+            "surface-container-low": "#f1f3fa",
+            "error-dim": "#770326",
+            "tertiary-dim": "#6a4187",
+            "primary": "#8523dd",
+            "on-tertiary-container": "#50286c",
+            "on-secondary-container": "#00634b",
+            "secondary-container": "#98ffd9",
+            "on-tertiary-fixed": "#390f55",
+            "primary-container": "#d8b1ff",
+            "tertiary": "#774d94",
+            "on-tertiary-fixed-variant": "#593176",
+            "tertiary-fixed-dim": "#cd9eec",
+            "on-secondary-fixed-variant": "#006e54",
+            "on-primary-fixed-variant": "#6500b2",
+            "secondary": "#006c53",
+            "surface-tint": "#8523dd",
+            "tertiary-container": "#dcacfb",
+            "background": "#f8f9ff",
+            "tertiary-fixed": "#dcacfb",
+            "surface-bright": "#f8f9ff",
+            "secondary-dim": "#005f48",
+            "surface": "#f8f9ff",
+            "surface-dim": "#d4dae6",
+            "secondary-fixed": "#98ffd9",
+            "inverse-surface": "#0b0e12",
+            "inverse-primary": "#b56eff",
+            "on-background": "#2d333b",
+            "surface-variant": "#dee3ed",
+            "on-tertiary": "#fff6fd",
+            "primary-dim": "#7803d0",
+            "on-primary": "#fff6ff",
+            "outline-variant": "#adb2bc",
+            "on-surface": "#2d333b",
+            "primary-fixed": "#d8b1ff",
+            "on-error-container": "#68001f",
+            "surface-container-high": "#e4e8f2",
+            "on-error": "#fff7f7",
+            "secondary-fixed-dim": "#89f0cb",
+            "surface-container": "#ebeef6",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#e5fff2"
           },
-        },
+          borderRadius: {
+            DEFAULT: "1rem",
+            lg: "2rem",
+            xl: "3rem",
+            full: "9999px"
+          },
+          fontFamily: {
+            headline: ["Lexend"],
+            body: ["Plus Jakarta Sans"],
+            label: ["Plus Jakarta Sans"]
+          }
+        }
       }
-    </script>
-<style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8f9ff; }
-        .headline-font { font-family: 'Lexend', sans-serif; }
-        .glass-card {
-            background: rgba(255, 255, 255, 0.4);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-        }
-        .scanner-line {
-            height: 2px;
-            background: linear-gradient(90deg, transparent, #8523dd, transparent);
-            box-shadow: 0 0 15px #8523dd;
-            position: absolute;
-            width: 100%;
-            top: 0;
-            animation: scan 4s linear infinite;
-        }
-        @keyframes scan {
-            0% { top: 0%; opacity: 0; }
-            10% { opacity: 1; }
-            90% { opacity: 1; }
-            100% { top: 100%; opacity: 0; }
-        }
-    </style>
-
-<link rel="stylesheet" href="/styles.css">
-
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    };
+  </script>
+  <style>
+    body { font-family: "Plus Jakarta Sans", sans-serif; background-color: #f8f9ff; }
+    h1, h2, h3, .headline-font { font-family: "Lexend", sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.42);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body class="text-on-surface selection:bg-primary-container selection:text-on-primary-container">
-<!-- TopAppBar -->
-<nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
-<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
-<div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400 headline-font">AI-Groom</div>
-<div class="hidden md:flex items-center gap-8">
-<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1 font-['Lexend'] font-medium text-sm tracking-tight" href="/solutions/">Platform</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/services/">Solutions</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/features/">Pricing</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300 font-['Lexend'] font-medium text-sm tracking-tight" href="/features/">ROI Calculator</a>
-</div>
-<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform active:scale-95">Get Started</button>
-</div>
-</nav>
-<!-- Hero Section -->
-<section class="relative pt-32 pb-20 px-8 overflow-hidden">
-<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
-<div class="flex-1 z-10">
-<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-bold text-xs uppercase tracking-widest mb-6">
-<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">insights</span>
-                    B2B Salon Solutions
-                </div>
-<h1 class="headline-font text-5xl lg:text-7xl font-extrabold text-on-surface leading-[1.1] mb-8 tracking-tight">
-                    Transform Your Salon <span class="text-primary italic">Operations</span> with AI
-                </h1>
-<p class="text-lg text-on-surface-variant max-w-xl mb-10 leading-relaxed font-body">
-                    Automate intake, recover missed calls, improve rebooking, and give owners one operating layer for growth. This is AI transformation for grooming salons, not another generic pet-tech add-on.
-                </p>
-<div class="flex flex-wrap gap-4">
-<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-full text-lg font-extrabold shadow-[0_20px_40px_rgba(133,35,221,0.2)] hover:shadow-[0_25px_50px_rgba(133,35,221,0.3)] transition-all flex items-center gap-3">
-                        Book Demo
-                        <span class="material-symbols-outlined">trending_up</span>
-</button>
-<button class="bg-surface-container-highest text-primary px-10 py-5 rounded-full text-lg font-bold hover:bg-surface-container-high transition-colors">
-                        Case Studies
-                    </button>
-</div>
-</div>
-<div class="flex-1 relative">
-<div class="relative rounded-xl overflow-hidden aspect-square shadow-2xl">
-<img alt="High-tech grooming salon" class="w-full h-full object-cover" data-alt="Close-up portrait of a fluffy white Samoyed dog in a minimalist neon-lit studio environment with purple and cyan ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_W_uKsLwszX1vxnjG9G4hDaDdcIuY1y7vvEyQ6PiIl3RT7xeH-Sfpl1i4dx2oqtSI3nN2BJNgdCywfelaSBZtBJb2pg3gUPVl1WJIv6sba8Gr6As7_DcCOkrtJrUyJAYr9xlleKxxLBdhdANid4olrFLIFJK2ISgYuuGU1mDCRAqrvy21rf2PWKkrmvQLTHpFZ_O-xQQN831JNEi2CP7jV_jFoXV-JLHJlLCRCe2fPRY1hDMxzxurwljAfeEox1nRmAOzptc08Q"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
-<div class="scanner-line"></div>
-<!-- AI Data Points Overlay -->
-<div class="absolute top-10 left-10 glass-card p-4 rounded-xl border border-white/20">
-<div class="text-[10px] uppercase font-bold text-primary mb-1">Weekly Growth</div>
-<div class="text-xl font-black headline-font">+28.5%</div>
-</div>
-<div class="absolute bottom-10 right-10 glass-card p-4 rounded-xl border border-white/20">
-<div class="text-[10px] uppercase font-bold text-secondary mb-1">Efficiency Score</div>
-<div class="text-xl font-black headline-font text-secondary">98/100</div>
-</div>
-</div>
-<!-- Floating Decorative Element -->
-<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-container rounded-full blur-3xl opacity-30"></div>
-<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-container rounded-full blur-3xl opacity-30"></div>
-</div>
-</div>
-</section>
-<!-- Efficiency Gains Section -->
-<section class="py-24 px-8 bg-surface-container-low">
-<div class="max-w-7xl mx-auto">
-<div class="text-center mb-16">
-<h2 class="headline-font text-4xl font-extrabold mb-4">Driving Salon ROI</h2>
-<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-<!-- ROI Stat 1 -->
-<div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl flex flex-col justify-between group overflow-hidden relative border border-outline-variant/30">
-<div class="relative z-10">
-<div class="w-16 h-16 rounded-full bg-primary-container/30 flex items-center justify-center mb-8 text-primary">
-<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">query_stats</span>
-</div>
-<h3 class="headline-font text-3xl font-bold mb-4">AI Intake Management</h3>
-<p class="text-on-surface-variant text-lg max-w-md">
-                            AI-Groom structures intake before the front desk gets overloaded, helping salons qualify requests faster and reduce manual back-and-forth.
-                        </p>
-</div>
-<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity">
-<img alt="Efficiency data" class="w-full h-full object-cover" data-alt="Digital wireframe overlay on a golden retriever's head showing point cloud mapping in a high-tech laboratory setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIEZrUX9sVwf7T37fzFgM2KOT0CJ3TQ09TBIUdsWeMUVSw2HqqXfUnYqhVumyIU_U_VGfIa-FzoP7F2eZvgHgzWoLDVZwhdT7Hs77WEHn7K8huZUeHeEm1m7YKEU0JTb8wy7v6aAHpldGoj7pPsE1YHwESQ8MyaUcd6Ka5f53odj0puHkpUFPB70WNS9TZ5hgItFbslfpMo7VZc_b3-PpeWT168vpSGwbxTozFnlqhB0XT1nwfwPQVE-pcWbtQPqWAn8mXxw-SwQ"/>
-</div>
-</div>
-<!-- ROI Stat 2 -->
-<div class="md:col-span-5 bg-primary p-10 rounded-xl text-on-primary flex flex-col justify-center relative overflow-hidden">
-<div class="relative z-10">
-<div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mb-8">
-<span class="material-symbols-outlined text-4xl">calendar_today</span>
-</div>
-<h3 class="headline-font text-3xl font-bold mb-4">Dynamic Scheduling</h3>
-<p class="text-primary-container text-lg">
-                            AI-optimized calendars reduce gaps and maximize groomer productivity, increasing daily capacity without adding scheduling chaos.
-                        </p>
-</div>
-<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-primary-container rounded-full blur-3xl opacity-20"></div>
-</div>
-<!-- ROI Stat 3 -->
-<div class="md:col-span-12 bg-surface-container-lowest p-10 rounded-xl flex flex-col md:flex-row items-center gap-12 group border border-outline-variant/30">
-<div class="flex-1">
-<div class="w-16 h-16 rounded-full bg-secondary-container/30 flex items-center justify-center mb-8 text-secondary">
-<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">payments</span>
-</div>
-<h3 class="headline-font text-3xl font-bold mb-4">Unmatched Profitability</h3>
-<p class="text-on-surface-variant text-lg">
-                            Clients using AI-Groom report stronger conversion, healthier rebooking cadence, and cleaner owner visibility within the first 90 days of rollout.
-                        </p>
-</div>
-<div class="flex-1 h-64 w-full rounded-lg overflow-hidden">
-<img alt="Modern salon operations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Professional pet stylist delicately brushing a small dog in a bright white modern studio with plants in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYIREM86D3phqYSeYjxViSYZ60eiT2evqTzeWBImD1qGssaR2czI8SYmJ39JO9SjYDMwZuSIOwYQHrAaLWUVv5oy4UVS2TicIaK78FdYL37EK6BRJBI0NrqIGtUNjXsD8VcBkphexbw-78QI3j6IuJyoiqbuhpn1moReLMi0OUq_7HSy2RyKxdhWzXkHvjxGG67_yqfwhqAlG3W8pFYOARdFeVpMrsGHhVxYCLrsjdiCTc47rK-3Hy0v5ZrpmeppP4QaniMNAtwA"/>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Feature Showcase -->
-<section class="py-24 px-8">
-<div class="max-w-7xl mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-<div class="order-2 lg:order-1">
-<div class="space-y-12">
-<div class="flex gap-6">
-<div class="shrink-0 w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
-</div>
-<div>
-<h4 class="headline-font text-xl font-bold mb-2">Automated Tech Stack</h4>
-<p class="text-on-surface-variant leading-relaxed">Integrated hardware and software that tracks supply usage and equipment health in real-time.</p>
-</div>
-</div>
-<div class="flex gap-6">
-<div class="shrink-0 w-14 h-14 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-3xl">monitoring</span>
-</div>
-<div>
-<h4 class="headline-font text-xl font-bold mb-2">Advanced Analytics Dashboard</h4>
-<p class="text-on-surface-variant leading-relaxed">Granular data on missed calls, repeat booking patterns, staff responsiveness, and revenue recovery to support better operating decisions.</p>
-</div>
-</div>
-<div class="flex gap-6">
-<div class="shrink-0 w-14 h-14 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
-<span class="material-symbols-outlined text-3xl">hub</span>
-</div>
-<div>
-<h4 class="headline-font text-xl font-bold mb-2">Multi-Location Management</h4>
-<p class="text-on-surface-variant leading-relaxed">Centralized control for salon franchises. Monitor performance across all your locations from a single interface.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="order-1 lg:order-2">
-<div class="relative group">
-<div class="absolute -inset-4 bg-primary/20 rounded-xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
-<img alt="Salon Software Dashboard" class="relative rounded-xl shadow-xl w-full" data-alt="Futuristic stainless steel pet bath station with digital displays and soft glowing purple ambient lights in a high-end salon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj-ob3hs0t7KGe5RqmLt0CJiWy1ZXoF-AmXbambkr0W3RpC_ef2S48xZt7j0J_sjz1L9NiyLCx3yOZ1iX3LeyUesVQWzCEsCBk3_c0Of5jhuaCZn5Hj2oW4f3c2-tRnSbcN2PXdAr5b_H5Lo9sjqsFYHRzcq97HmwVBHkX1a2sMpW9OXS3XOHzu8Pm7Qvwkwd_Z-bSHks370rg2FWfqXJ4VuJmrZbNsl48ra2BkypN_fh2JGh1jpPdKmnBUiPO1_BXMwpATPMKPA"/>
-<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-xl border border-white/20 shadow-xl max-w-xs">
-<div class="flex items-center gap-3 mb-3">
-<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
-<span class="font-bold text-sm">Enterprise Grade SaaS</span>
-</div>
-<p class="text-xs text-on-surface-variant">Secure, scalable, and built for modern grooming salon operators.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Booking Widget (B2B Leads) -->
-<section class="py-24 px-8 bg-surface-container">
-<div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
-<div class="md:w-1/3 bg-primary p-12 text-on-primary flex flex-col justify-between">
-<div>
-<h2 class="headline-font text-3xl font-extrabold mb-6 leading-tight">Ready for a Transformation?</h2>
-<p class="opacity-80 text-sm leading-relaxed mb-8">Partner with AI-Groom and scale your operations with the world's smartest salon management platform.</p>
-</div>
-<div class="flex items-center gap-4">
-<div class="flex -space-x-3">
-<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a professional pet groomer smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt28hVgR8ft0nrD8-eGaHK3Hnptbue_kiwD7IdrIom6KpLrnEWzjb20phPvTKNxmxazPuFWMm7hQnE4zMIR9nL-gcvLFKJQBfKs676VY6jCaTHWECn_Xo4cH2xmESYb04nIyZiRoW_AdP8bQL3LN5hmV_ITPS1At6CUcmi2C7GjfY2QyNQQzQfsdLCmKzFY_k-hcSCKycrDZELgb5F3bJUAJxFEgC3nYldB4VBtuCg96iFIE-4qwHrdwI6QEfSjXfCOn9bgnfskw"/>
-<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a female pet groomer with colorful hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL3E02gxicEDE05MmGiU0SxEdvi3apxbnaoUkCd76JV-pmjiiRzFIU-ic8GoS8crGyT0JcCb68TVUm2-mWT3FMR0MW6Qe5UuxszsijwPcrwaSSW6egYQSPzqk7l9d5rBFhitg_XyyxDKVMT-_IDcyZOQ1CFhwMwHgE7HWQQ_nw0yZls95TvykIeT3luQIDvi1eSXeSuc9gpe30C-a0dc4a4KhKgCzOmTIyPb8d47FHV1VzDDYy9EY4cE3yZPXUMYje3graK5z06g"/>
-<img class="w-10 h-10 rounded-full border-2 border-primary" data-alt="Portrait of a male groomer in professional uniform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQntD3d_ssjlwnl87XHx1cNxnedAWYQ4ld9WZ0WOJClxxylTD2SE1pNDBtGcb_8wRecX40Ynkw3BdGtHpaO3RbFVTY1y_yqeNrMxioWBjCUuxMaAC_R5N-mCn3-2KkqmKkUgeNkAOFN3KCvMD7nD9iin3BUgalhIpBn4zEAlQHwoTNMqjen8EpaGoO-WakdmJig6TvUEM9CfSLhD84n3YbMZ1Cr8cZRW1IUFeYJgXdxu019Q0vnGCEcSukv7dc_9IP0tRnR4l7zA"/>
-</div>
-<span class="text-xs font-bold">500+ Salons Scaling</span>
-</div>
-</div>
-<div class="md:w-2/3 p-12">
-<form class="space-y-6" data-lead-form>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="space-y-2">
-<label class="text-sm font-bold text-on-surface-variant headline-font">Salon Name</label>
-<input class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="The Barking Boutique" type="text" name="salon_name" required/>
-</div>
-<div class="space-y-2">
-<label class="text-sm font-bold text-on-surface-variant headline-font">Number of Groomers</label>
-<select class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest" name="team_size" required>
-<option>1-5 Groomers</option>
-<option>6-15 Groomers</option>
-<option>16-50 Groomers</option>
-<option>50+ (Enterprise)</option>
-</select>
-</div>
-</div>
-<div class="space-y-2">
-<label class="text-sm font-bold text-on-surface-variant headline-font">Goals / Tasks</label>
-<textarea class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="What are you looking to optimize? (e.g., Scheduling, Revenue, Automated Intake)" rows="3" name="goals" required></textarea>
-</div>
-<div class="space-y-2">
-<label class="text-sm font-bold text-on-surface-variant headline-font">Contact Email</label>
-<input class="w-full px-5 py-3 rounded-lg bg-surface-container-high border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest" placeholder="owner@salon.com" type="email" name="email" required/>
-</div>
-<input type="hidden" name="form_source" value="B2B Solutions"/>
-<button class="w-full py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-black headline-font text-lg shadow-lg hover:shadow-xl transition-shadow mt-4">Get My ROI Proposal</button>
-<p class="text-xs text-on-surface-variant font-body" data-form-status>We will email this request to the AIgroom team.</p>
-</form>
-</div>
-</div>
-</section>
-<!-- Footer -->
-<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8 tonal-shift">
-<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
-<div class="flex flex-col items-center md:items-start">
-<div class="font-['Lexend'] font-bold text-slate-900 dark:text-white text-xl mb-2">AI-Groom B2B</div>
-<p class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 dark:text-slate-400">Scaling salon businesses through intelligent automation.</p>
-</div>
-<div class="flex gap-8">
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/contact/">Partner Portal</a>
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/privacy/">Terms of SaaS</a>
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="/contact/">Sales Contact</a>
-</div>
-<div class="text-slate-500 dark:text-slate-400 font-['Plus_Jakarta_Sans'] text-sm">
-                © 2024 AI-Groom Inc. All rights reserved.
-</div>
-</div>
-</footer>
-<script src="/app.js" type="module"></script>
-<script>
-  document.querySelectorAll("button").forEach((button) => {
-    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
-    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
-    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
-    else if (["contact", "sales contact"].includes(label)) go("/contact/");
-    else if (["view more transformations"].includes(label)) go("/before-after/");
-  });
-</script>
-</body></html>
+<body class="bg-surface text-on-surface overflow-x-hidden" data-page="solutions">
+  <nav class="fixed top-0 w-full z-50 bg-white/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+      <div class="text-2xl font-black tracking-tighter text-purple-600">AI-Groom</div>
+      <div class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium text-sm tracking-tight">
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+        <a class="text-purple-600 font-bold border-b-2 border-purple-600 pb-1" href="/solutions/">Platform</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Proof</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/contact/">Contact</a>
+      </div>
+      <button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform active:scale-95" data-route="/demo/">
+        Book Demo
+      </button>
+    </div>
+  </nav>
+
+  <main class="pt-28 pb-24">
+    <section class="px-6 py-16 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-10 md:p-14 shadow-[0_30px_80px_rgba(133,35,221,0.08)] border border-outline-variant/20 relative overflow-hidden">
+          <div class="absolute -top-24 -right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+          <div class="relative z-10">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-[0.18em] uppercase mb-6">
+              <span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">insights</span>
+              Platform View
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black tracking-tight leading-[0.95] mb-6">
+              How AI-Groom
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">actually runs</span>
+            </h1>
+            <p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+              This is the operating layer behind the promise: inbound capture, AI-assisted follow-up, operator control,
+              and clear owner visibility. The goal is simple: useful AI functionality that improves salon operations without turning the business into an experiment.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button class="bg-gradient-to-r from-primary to-primary-container text-white px-8 py-4 rounded-full font-extrabold text-lg shadow-[0_20px_40px_rgba(133,35,221,0.2)] hover:shadow-[0_24px_48px_rgba(133,35,221,0.28)] transition-all" data-route="/demo/">
+                Reserve your private demo
+              </button>
+              <button class="bg-surface-container-high text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-surface-container transition-colors" data-route="/before-after/">
+                See the proof
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 grid gap-6">
+          <div class="rounded-xl overflow-hidden shadow-2xl relative min-h-[240px]">
+            <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_W_uKsLwszX1vxnjG9G4hDaDdcIuY1y7vvEyQ6PiIl3RT7xeH-Sfpl1i4dx2oqtSI3nN2BJNgdCywfelaSBZtBJb2pg3gUPVl1WJIv6sba8Gr6As7_DcCOkrtJrUyJAYr9xlleKxxLBdhdANid4olrFLIFJK2ISgYuuGU1mDCRAqrvy21rf2PWKkrmvQLTHpFZ_O-xQQN831JNEi2CP7jV_jFoXV-JLHJlLCRCe2fPRY1hDMxzxurwljAfeEox1nRmAOzptc08Q" alt="Grooming salon AI workflow">
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 glass-card rounded-2xl p-5 border border-white/20">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-primary mb-2">AI workflow map</div>
+              <div class="text-2xl font-black mb-2">Capture -> qualify -> book -> rebook</div>
+              <p class="text-sm text-on-surface-variant">One clear operating spine instead of disconnected tools and guesswork.</p>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="bg-primary text-white rounded-xl p-6">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-primary-container mb-3">AI stack</div>
+              <div class="text-3xl font-black mb-2">Flexible</div>
+              <p class="text-sm text-primary-container">Use the strongest provider for the use case without rebuilding the whole workflow every time.</p>
+            </div>
+            <div class="bg-surface-container-low rounded-xl p-6 border border-outline-variant/20">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Operator stance</div>
+              <div class="text-3xl font-black mb-2 text-secondary">Controlled</div>
+              <p class="text-sm text-on-surface-variant">AI where it helps, human review where brand risk or nuance still matters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 py-24 bg-surface-container-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-3xl mb-12">
+          <span class="text-secondary font-bold uppercase tracking-[0.18em] text-xs">Platform layers</span>
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight mt-4 mb-4">Three layers the owner can actually understand</h2>
+          <p class="text-lg text-on-surface-variant">
+            The platform should not feel mysterious. It should feel like a clear machine that captures demand, runs repeatable workflows, and shows the owner what changed.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/20 shadow-[0_16px_40px_rgba(0,0,0,0.04)]">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5" style="font-variation-settings: 'FILL' 1;">ring_volume</span>
+            <h3 class="text-2xl font-black mb-3">Inbound Capture</h3>
+            <p class="text-on-surface-variant">Calls, messages, form requests, and missed opportunities land in one intake layer instead of disappearing into separate channels.</p>
+          </article>
+          <article class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/20 shadow-[0_16px_40px_rgba(0,0,0,0.04)]">
+            <span class="material-symbols-outlined text-4xl text-secondary mb-5" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            <h3 class="text-2xl font-black mb-3">AI Workflow Engine</h3>
+            <p class="text-on-surface-variant">Qualification, reminder flows, rebooking prompts, and customer messaging can be automated where the logic is stable enough to trust.</p>
+          </article>
+          <article class="bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/20 shadow-[0_16px_40px_rgba(0,0,0,0.04)]">
+            <span class="material-symbols-outlined text-4xl text-primary mb-5" style="font-variation-settings: 'FILL' 1;">query_stats</span>
+            <h3 class="text-2xl font-black mb-3">Owner Visibility</h3>
+            <p class="text-on-surface-variant">The owner sees what got recovered, what booked, what repeated, and what still needs human attention.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 py-24">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-5">
+          <span class="text-primary font-bold uppercase tracking-[0.18em] text-xs">What makes this usable</span>
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight mt-4 mb-6">Strong AI providers are only useful when the workflow around them is disciplined.</h2>
+          <p class="text-lg text-on-surface-variant mb-10">
+            AI-Groom is not a one-model product. It is a workflow product. That means the AI layer stays behind a clear operational structure instead of becoming the whole product story.
+          </p>
+        </div>
+        <div class="lg:col-span-7 bg-surface-container-low rounded-xl p-8 md:p-10 border border-outline-variant/20">
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-surface-container-lowest rounded-xl p-6">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Provider orchestration</div>
+              <div class="text-2xl font-black mb-2">Best model for the use case</div>
+              <p class="text-on-surface-variant text-sm">Different providers can power different steps, while the business still experiences one coherent workflow.</p>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-6">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Guardrails</div>
+              <div class="text-2xl font-black mb-2">Human review where trust matters</div>
+              <p class="text-on-surface-variant text-sm">Escalation and operator checkpoints stay in place for reputation-sensitive conversations and edge cases.</p>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-6">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Measurement</div>
+              <div class="text-2xl font-black mb-2">Operational proof, not AI theater</div>
+              <p class="text-on-surface-variant text-sm">Recovery, rebooking, owner visibility, and front-desk calm are what matter, not abstract model benchmarks.</p>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-6">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Rollout logic</div>
+              <div class="text-2xl font-black mb-2">One narrow pilot first</div>
+              <p class="text-on-surface-variant text-sm">The first salon workflow should be small enough to verify and strong enough to justify the next step.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 pb-24">
+      <div class="max-w-7xl mx-auto bg-gradient-to-r from-primary to-[#9e4df0] rounded-[2rem] p-10 md:p-14 text-white overflow-hidden relative">
+        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-white/10 blur-2xl"></div>
+        <div class="relative z-10 max-w-3xl">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 font-bold text-xs tracking-[0.18em] uppercase mb-5">Next step</span>
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight mb-5">Book the walkthrough and we will map the first live workflow.</h2>
+          <p class="text-lg text-primary-container mb-8">
+            We will show where the AI layer should sit, where humans stay in control, and what proof the pilot needs to produce.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button class="bg-white text-primary px-8 py-4 rounded-full font-extrabold text-lg hover:scale-[1.02] transition-transform" data-route="/demo/">
+              Reserve your private demo
+            </button>
+            <button class="bg-white/10 border border-white/20 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/15 transition-colors" data-route="/contact/">
+              Contact the team
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant/20">
+    <div class="max-w-7xl mx-auto px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-on-surface-variant">
+      <div>
+        <div class="text-lg font-black text-on-surface mb-1">AI-Groom</div>
+        <div>Operational AI for modern grooming salons.</div>
+      </div>
+      <div class="flex gap-6">
+        <a href="/">Home</a>
+        <a href="/solutions/">Platform</a>
+        <a href="/before-after/">Proof</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

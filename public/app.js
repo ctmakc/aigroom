@@ -194,3 +194,85 @@ for (const form of leadForms) {
     }
   });
 }
+
+const navigateToRoute = (element, event) => {
+  const href = element.getAttribute("data-route");
+  if (!href) return;
+  event.preventDefault();
+  window.location.href = href;
+};
+
+for (const element of document.querySelectorAll("[data-route]")) {
+  element.addEventListener("click", (event) => {
+    navigateToRoute(element, event);
+  });
+
+  element.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      navigateToRoute(element, event);
+    }
+  });
+}
+
+for (const group of document.querySelectorAll("[data-choice-group]")) {
+  const input = group.querySelector("[data-choice-input]");
+  const buttons = [...group.querySelectorAll("[data-choice-value]")];
+
+  const render = (value) => {
+    for (const button of buttons) {
+      const active = button.getAttribute("data-choice-value") === value;
+      button.classList.toggle("bg-primary-container", active);
+      button.classList.toggle("text-on-primary-container", active);
+      button.classList.toggle("border-primary", active);
+      button.classList.toggle("bg-surface-container-high", !active);
+      button.classList.toggle("text-on-surface-variant", !active);
+      button.classList.toggle("border-transparent", !active);
+    }
+    if (input) input.value = value;
+  };
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      render(button.getAttribute("data-choice-value") || "");
+    });
+  }
+
+  const initial =
+    input?.value ||
+    buttons.find((button) => button.classList.contains("border-primary"))?.getAttribute("data-choice-value") ||
+    buttons[0]?.getAttribute("data-choice-value") ||
+    "";
+
+  render(initial);
+}
+
+for (const group of document.querySelectorAll("[data-filter-group]")) {
+  const buttons = [...group.querySelectorAll("[data-filter-value]")];
+  const items = [...document.querySelectorAll("[data-filter-item]")];
+
+  const render = (value) => {
+    for (const button of buttons) {
+      const active = button.getAttribute("data-filter-value") === value;
+      button.classList.toggle("bg-primary", active);
+      button.classList.toggle("text-white", active);
+      button.classList.toggle("shadow-lg", active);
+      button.classList.toggle("shadow-primary/30", active);
+      button.classList.toggle("bg-surface-container-highest", !active);
+      button.classList.toggle("text-on-surface-variant", !active);
+    }
+
+    for (const item of items) {
+      const categories = (item.getAttribute("data-filter-item") || "").split(/\s+/).filter(Boolean);
+      const show = value === "all" || categories.includes(value);
+      item.style.display = show ? "" : "none";
+    }
+  };
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      render(button.getAttribute("data-filter-value") || "all");
+    });
+  }
+
+  render("all");
+}

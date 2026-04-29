@@ -1,54 +1,151 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="light" lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIgroom | Privacy</title>
-  <meta name="description" content="Privacy information for AIgroom demo requests and operator conversations.">
+  <title>AI-Groom | Privacy</title>
+  <meta
+    name="description"
+    content="Privacy information for AI-Groom demo requests and salon workflow conversations."
+  >
   <link rel="canonical" href="https://aigroom.pages.dev/privacy/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "outline": "#767b84",
+            "primary": "#8523dd",
+            "primary-container": "#d8b1ff",
+            "secondary": "#006c53",
+            "secondary-container": "#98ffd9",
+            "background": "#f8f9ff",
+            "surface": "#f8f9ff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f1f3fa",
+            "surface-container": "#ebeef6",
+            "surface-container-high": "#e4e8f2",
+            "surface-variant": "#dee3ed",
+            "on-background": "#2d333b",
+            "on-surface": "#2d333b",
+            "on-surface-variant": "#5a5f68",
+            "outline-variant": "#adb2bc",
+            "on-primary": "#fff6ff"
+          },
+          borderRadius: {
+            DEFAULT: "1rem",
+            lg: "2rem",
+            xl: "3rem",
+            full: "9999px"
+          },
+          fontFamily: {
+            headline: ["Lexend"],
+            body: ["Plus Jakarta Sans"]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: "Plus Jakarta Sans", sans-serif; background-color: #f8f9ff; }
+    h1, h2, h3, .headline-font { font-family: "Lexend", sans-serif; }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.42);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body data-page="privacy">
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="/"><span class="brand-mark">AI</span><span class="brand-copy"><span>AIgroom</span><span class="brand-kicker">AI Pet Grooming</span></span></a>
-      <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <nav class="nav-links" data-nav-links>
-        <a href="/" data-page-link="home">Home</a>
-        <a href="/services/" data-page-link="services">Services</a>
-        <a href="/features/" data-page-link="features">Features & ROI</a>
-        <a href="/solutions/" data-page-link="solutions">B2B Solutions</a>
-        <a href="/demo/" data-page-link="demo">Software Demo</a>
-        <a href="/team/" data-page-link="team">Team</a>
-        <a href="/contact/" data-page-link="contact">Contact</a>
-      </nav>
-      <div class="nav-actions"><a class="button" href="/demo/">Book a Demo</a></div>
+<body class="bg-surface text-on-surface overflow-x-hidden" data-page="privacy">
+  <nav class="fixed top-0 w-full z-50 bg-white/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+      <div class="text-2xl font-black tracking-tighter text-purple-600">AI-Groom</div>
+      <div class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium text-sm tracking-tight">
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/solutions/">Platform</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Proof</a>
+        <a class="text-slate-600 hover:text-purple-500 transition-colors duration-300" href="/contact/">Contact</a>
+      </div>
+      <button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform active:scale-95" data-route="/demo/">
+        Book Demo
+      </button>
     </div>
-  </header>
-  <main>
-    <section class="page-hero">
-      <div class="shell">
-        <div class="section-panel" data-reveal>
-          <span class="eyebrow">Privacy</span>
-          <h1>We only ask for enough information to tailor the conversation.</h1>
-          <p class="lead">Demo requests are used to understand salon size, current booking stack, and operational pain points. We do not sell inquiry data. If you want records removed, contact hello@aigroom.ai.</p>
+  </nav>
+
+  <main class="pt-28 pb-24">
+    <section class="px-6 py-16 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_30px_80px_rgba(133,35,221,0.08)] border border-outline-variant/20">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-[0.18em] uppercase mb-6">
+            Privacy
+          </span>
+          <h1 class="text-5xl md:text-6xl font-black tracking-tight leading-[0.95] mb-5">We only collect enough information to understand the salon workflow.</h1>
+          <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+            AI-Groom uses contact details and form responses to evaluate fit, prepare a pilot conversation, and follow up about the workflow you asked us to review.
+          </p>
+          <div class="space-y-4">
+            <div class="bg-surface-container-low rounded-2xl p-5 border border-outline-variant/20">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">What we store</div>
+              <p class="text-sm text-on-surface-variant">Name, email, salon name, site URL, team size, and the problem statement you send through the contact or demo forms.</p>
+            </div>
+            <div class="bg-surface-container-low rounded-2xl p-5 border border-outline-variant/20">
+              <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-2">What we do not do</div>
+              <p class="text-sm text-on-surface-variant">We do not sell inquiry data or use your request as a mailing-list asset. If a pilot does not move forward, we keep communication practical and limited.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-[2rem] p-8 border border-white/20">
+          <div class="text-[11px] uppercase tracking-[0.18em] font-bold text-on-surface-variant mb-3">Data requests</div>
+          <p class="text-on-surface font-semibold mb-2">ctmakc@gmail.com</p>
+          <p class="text-on-surface-variant">If you want your inquiry removed or want to confirm what we have on file, email us directly and we will handle it manually.</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-10 shadow-[0_30px_80px_rgba(133,35,221,0.08)] border border-outline-variant/20">
+          <h2 class="text-3xl md:text-4xl font-black tracking-tight mb-5">How form data is used</h2>
+          <div class="space-y-5 text-on-surface-variant leading-relaxed">
+            <p>We use your submission to understand whether the workflow is real, whether a pilot makes sense, and what kind of operational AI layer would actually help your salon.</p>
+            <p>Form entries may be routed into internal automation so the AI-Groom team can review requests quickly and reply with the next practical step. That routing is for operations, not resale or broad profiling.</p>
+            <p>If a project moves forward, any deeper data handling expectations are discussed explicitly during the pilot or implementation conversation instead of being hidden behind vague marketing language.</p>
+          </div>
+        </div>
+
+        <div class="bg-surface-container rounded-[2rem] p-8 border border-outline-variant/20">
+          <h2 class="text-2xl font-black tracking-tight mb-4">Simple policy</h2>
+          <ul class="space-y-3 text-sm text-on-surface-variant">
+            <li>We collect only what is needed to evaluate and respond to your request.</li>
+            <li>We keep communication focused on the workflow you asked about.</li>
+            <li>We do not sell submitted information to third parties.</li>
+            <li>We will remove inquiry records on request where practical and lawful.</li>
+          </ul>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer">
-    <div class="shell footer-card">
-      <div class="footer-grid">
-        <div><h3>AIgroom</h3><p>Questions about handling data? Contact the team directly.</p></div>
-        <div><h3>Explore</h3><div class="footer-links"><a href="/contact/">Contact</a><a href="/demo/">Software Demo</a></div></div>
-        <div><h3>Back</h3><div class="footer-links"><a href="/">Home</a></div></div>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant/20">
+    <div class="max-w-7xl mx-auto px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-on-surface-variant">
+      <div>
+        <div class="text-lg font-black text-on-surface mb-1">AI-Groom</div>
+        <div>Operational AI for grooming salons, with a cleaner public flow.</div>
+      </div>
+      <div class="flex gap-6">
+        <a href="/">Home</a>
+        <a href="/solutions/">Platform</a>
+        <a href="/before-after/">Proof</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
       </div>
     </div>
   </footer>
+
   <script src="/app.js" type="module"></script>
 </body>
 </html>

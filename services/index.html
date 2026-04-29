@@ -103,18 +103,19 @@
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
-<body class="text-on-surface overflow-x-hidden">
+<body class="text-on-surface overflow-x-hidden" data-page="services">
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-white/40 dark:bg-slate-900/40 backdrop-blur-xl shadow-[0_20px_50px_rgba(133,35,221,0.06)]">
 <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
 <div class="text-2xl font-black tracking-tighter text-purple-600 dark:text-purple-400">AI-Groom</div>
 <div class="hidden md:flex items-center gap-8 font-['Lexend'] font-medium text-sm tracking-tight">
 <a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/">Home</a>
-<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Gallery</a>
-<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1" href="/services/">Services</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/solutions/">Platform</a>
+<a class="text-purple-600 dark:text-purple-400 font-bold border-b-2 border-purple-600 pb-1" href="/services/">Modules</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/before-after/">Proof</a>
 <a class="text-slate-600 dark:text-slate-300 hover:text-purple-500 transition-colors duration-300" href="/team/">About</a>
 </div>
-<button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2 rounded-full font-bold text-sm Active: scale-95 transition-transform">
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-6 py-2 rounded-full font-bold text-sm Active: scale-95 transition-transform" data-route="/demo/">
                 Book Demo
             </button>
 </div>
@@ -124,15 +125,15 @@
 <header class="mb-20 text-center relative">
 <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 bg-primary/5 blur-[120px] rounded-full -z-10"></div>
 <h1 class="text-5xl md:text-7xl font-black tracking-tight text-on-surface mb-6">
-                AI <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Transformation Modules</span>
+                Core <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Revenue Modules</span>
 </h1>
 <p class="text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto font-medium">
-                Modules for grooming salons that need missed-call recovery, cleaner scheduling, stronger rebooking, and owner visibility.
+                Pick the operational layers first: inbound recovery, review capture, retention loops, and owner reporting. Each module can launch on its own, then stack into one cleaner AI operating system for the salon.
             </p>
 </header>
 <!-- Services Grid -->
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<!-- Service 1: Neural Style Matching (Featured) -->
+<!-- Service 1: Missed-Call Rescue -->
 <div class="lg:col-span-8 group">
 <div class="relative overflow-hidden bg-surface-container-lowest rounded-xl ambient-glow transition-all duration-500 hover:translate-y-[-4px]">
 <div class="aspect-[16/9] overflow-hidden">
@@ -143,14 +144,14 @@
 <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
 <span class="px-4 py-1.5 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-widest uppercase">Core Revenue Module</span>
 <div class="flex items-baseline gap-1 bg-surface-container-high px-4 py-2 rounded-full">
-<span class="text-xs font-bold text-on-surface-variant uppercase tracking-tighter">Recovered</span>
-<span class="text-2xl font-black text-primary">18%</span>
-<span class="text-xs text-on-surface-variant">missed revenue</span>
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-tighter">Deployment</span>
+<span class="text-2xl font-black text-primary">Credit-first</span>
+<span class="text-xs text-on-surface-variant">launch path</span>
 </div>
 </div>
 <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Missed-Call Rescue</h2>
 <p class="text-on-surface-variant text-lg leading-relaxed mb-8 max-w-xl">
-                            Capture intent when the salon cannot answer. AI-Groom follows up immediately and routes high-intent prospects back into booking before demand disappears.
+                            Capture intent when the salon cannot answer. AI-Groom follows up immediately and routes high-intent prospects back into booking before demand disappears, while keeping provider choice open for cost control.
                         </p>
 <ul class="space-y-4 mb-10">
 <li class="flex items-center gap-3 text-on-surface font-semibold">
@@ -161,15 +162,19 @@
 <span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span>
                                 Lead qualification routing
                             </li>
+<li class="flex items-center gap-3 text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary" data-icon="tune">tune</span>
+                                Model and credit routing
+                            </li>
 </ul>
-<button class="bg-primary text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-primary-dim transition-all group/btn">
+<button class="bg-primary text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-primary-dim transition-all group/btn" data-route="/solutions/">
                             See the workflow
                             <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
 </button>
 </div>
 </div>
 </div>
-<!-- Service 2: Ozone Tech Spa -->
+<!-- Service 2: Review and Retention -->
 <div class="lg:col-span-4 h-full">
 <div class="bg-surface-container-low rounded-xl p-8 flex flex-col h-full border border-outline-variant/10">
 <div class="mb-8 rounded-lg overflow-hidden bg-white aspect-square relative">
@@ -183,20 +188,20 @@
 </div>
 <h3 class="text-2xl font-bold mb-4">Review &amp; Retention Engine</h3>
 <p class="text-on-surface-variant text-sm mb-8 leading-relaxed">
-                        Trigger review requests after strong visits, route weak experiences into recovery flows, and build a healthier repeat-booking loop.
+                        Trigger review requests after strong visits, route weak experiences into recovery flows, and keep token-heavy steps limited to the interactions that actually need them.
                     </p>
 <div class="mt-auto">
 <div class="flex items-center justify-between mb-6 pb-6 border-b border-outline-variant/20">
-<span class="text-sm font-bold text-on-surface-variant uppercase">Review lift</span>
-<span class="text-2xl font-black text-secondary">2.4x</span>
+<span class="text-sm font-bold text-on-surface-variant uppercase">Routing mode</span>
+<span class="text-2xl font-black text-secondary">Hybrid</span>
 </div>
-<button class="w-full bg-secondary text-on-secondary px-6 py-4 rounded-full font-bold flex justify-center items-center gap-2 hover:bg-secondary-dim transition-all">
-                            Request Demo
+<button class="w-full bg-secondary text-on-secondary px-6 py-4 rounded-full font-bold flex justify-center items-center gap-2 hover:bg-secondary-dim transition-all" data-route="/demo/">
+                            Book Demo
                         </button>
 </div>
 </div>
 </div>
-<!-- Service 3: Smart Trimming (Wide Card) -->
+<!-- Service 3: Owner Dashboard -->
 <div class="lg:col-span-12">
 <div class="glass-card rounded-xl p-8 md:p-12 border border-white/30 flex flex-col md:flex-row gap-12 items-center ambient-glow">
 <div class="flex-1 space-y-6">
@@ -208,16 +213,16 @@
 </div>
 <h2 class="text-4xl font-extrabold tracking-tight">Owner Dashboard</h2>
 <p class="text-on-surface-variant text-lg">
-                            One view for missed calls, repeat booking trends, lead sources, recovered appointments, and staff responsiveness across one or many locations.
+                            One view for missed calls, repeat booking trends, lead sources, recovered appointments, and staff responsiveness across one or many locations, including the live provider and budget posture behind each workflow.
                         </p>
 <div class="flex flex-wrap gap-4">
 <div class="bg-surface-container-high px-6 py-3 rounded-xl border border-primary/5">
 <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mb-1">Single location</p>
-<p class="text-2xl font-black text-on-surface">Starter<span class="text-xs font-medium"> stack</span></p>
+<p class="text-2xl font-black text-on-surface">Pilot<span class="text-xs font-medium"> rollout</span></p>
 </div>
 <div class="bg-primary px-6 py-3 rounded-xl border border-primary-fixed-dim/20 shadow-lg shadow-primary/20">
 <p class="text-[10px] text-on-primary-container font-bold uppercase tracking-widest mb-1">Multi-location</p>
-<p class="text-2xl font-black text-white">Ops<span class="text-xs font-medium"> suite</span></p>
+<p class="text-2xl font-black text-white">Scale<span class="text-xs font-medium"> suite</span></p>
 </div>
 </div>
 </div>
@@ -229,31 +234,31 @@
 </div>
 <!-- Add-on Quick Grid -->
 <section class="mt-32">
-<h3 class="text-3xl font-black mb-12 text-center">Expansion Modules</h3>
+<h3 class="text-3xl font-black mb-12 text-center">Credit-Ready Stack Paths</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
 <!-- Addon Item -->
-<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer" data-route="/contact/" role="link" tabindex="0">
 <span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="monitoring">monitoring</span>
-<h4 class="font-bold text-sm mb-2">Call Intelligence</h4>
-<p class="text-2xl font-black text-primary">Add-on</p>
+<h4 class="font-bold text-sm mb-2">OpenAI Path</h4>
+<p class="text-2xl font-black text-primary">API-first</p>
 </div>
 <!-- Addon Item -->
-<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer" data-route="/contact/" role="link" tabindex="0">
 <span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="videocam">videocam</span>
-<h4 class="font-bold text-sm mb-2">Lead Attribution</h4>
-<p class="text-2xl font-black text-primary">Add-on</p>
+<h4 class="font-bold text-sm mb-2">Anthropic Path</h4>
+<p class="text-2xl font-black text-primary">Agent layer</p>
 </div>
 <!-- Addon Item -->
-<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer" data-route="/contact/" role="link" tabindex="0">
 <span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="scent">fragrance</span>
-<h4 class="font-bold text-sm mb-2">Membership Nudges</h4>
-<p class="text-2xl font-black text-primary">Add-on</p>
+<h4 class="font-bold text-sm mb-2">Google Cloud Path</h4>
+<p class="text-2xl font-black text-primary">Infra + Gemini</p>
 </div>
 <!-- Addon Item -->
-<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer">
+<div class="bg-surface-container-lowest p-6 rounded-lg text-center hover:bg-primary/5 transition-all border border-transparent hover:border-primary/20 cursor-pointer" data-route="/contact/" role="link" tabindex="0">
 <span class="material-symbols-outlined text-4xl text-primary mb-4" data-icon="brush">brush</span>
-<h4 class="font-bold text-sm mb-2">Multi-site Reporting</h4>
-<p class="text-2xl font-black text-primary">Add-on</p>
+<h4 class="font-bold text-sm mb-2">Open-Source Path</h4>
+<p class="text-2xl font-black text-primary">Fallback</p>
 </div>
 </div>
 </section>
@@ -274,17 +279,9 @@
 </footer>
 <!-- Floating UI Element -->
 <div class="fixed bottom-8 right-8 z-40 md:hidden">
-<button class="bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center ambient-glow shadow-2xl">
+<button class="bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center ambient-glow shadow-2xl" data-route="/demo/">
 <span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
 </button>
 </div>
-<script>
-  document.querySelectorAll("button").forEach((button) => {
-    const label = button.textContent.replace(/\s+/g, " ").trim().toLowerCase();
-    const go = (href) => button.addEventListener("click", () => { window.location.href = href; });
-    if (["book now", "book demo", "request demo", "get started", "get my roi proposal"].includes(label)) go("/demo/");
-    else if (["contact", "sales contact"].includes(label)) go("/contact/");
-    else if (["view more transformations"].includes(label)) go("/before-after/");
-  });
-</script>
+<script src="/app.js" type="module"></script>
 </body></html>
